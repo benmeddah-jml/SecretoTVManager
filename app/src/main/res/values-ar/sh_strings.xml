@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sh_remote">الريموت ولوحة اللمس</string>
+    <string name="sh_settings">الإعدادات</string>
+    <string name="sh_question">ماذا تريد أن تفعل؟</string>
+</resources>

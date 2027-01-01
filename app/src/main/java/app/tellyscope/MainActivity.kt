@@ -208,6 +208,7 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
     // The TV's page comes back on the tab it was left on, from History or any screen its menu opens.
     var tvTab by rememberSaveable { mutableStateOf(TvTab.Overview) }
     var debloat by rememberSaveable { mutableStateOf(false) }
+    var hub by rememberSaveable { mutableStateOf(true) }
     var settings by rememberSaveable { mutableStateOf(false) }
     var whatsNew by rememberSaveable { mutableStateOf(false) }
     var access by rememberSaveable { mutableStateOf(false) }
@@ -389,6 +390,13 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
             onHelpAdd = { vm.openReport(ReportKind.NewTv) },
         )
     } else {
+        if (hub) app.tellyscope.ui.SmartHandHome(
+            tv = state.selected?.model.orEmpty(),
+            onRemote = { remote = true },
+            onTab = { tvTab = it; hub = false },
+            onSettings = { settings = true },
+        ) else {
+        BackHandler(enabled = !remote) { hub = true }
         DeviceTabsScreen(
             state = state,
             snackbar = snackbar,
@@ -450,6 +458,7 @@ fun TellyscopeApp(vm: TellyscopeViewModel) {
                 access = accessActions(vm) { access = false },
             ),
         )
+        }
         // A sheet over the TV's page, so the page stays where it was underneath; Back or a drag closes it.
         if (remote) {
             DisposableEffect(Unit) { onDispose { vm.closeRemote() } }

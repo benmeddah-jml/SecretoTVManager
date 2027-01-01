@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sh_remote">Remote &amp; touchpad</string>
+    <string name="sh_settings">Settings</string>
+    <string name="sh_question">Choose what to do</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sh_remote">Télécommande et pavé</string>
+    <string name="sh_settings">Réglages</string>
+    <string name="sh_question">Que voulez-vous faire ?</string>
+</resources>
