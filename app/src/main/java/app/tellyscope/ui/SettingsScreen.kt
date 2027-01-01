@@ -135,6 +135,14 @@ fun SettingsScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             item {
+                androidx.compose.foundation.Image(
+                    androidx.compose.ui.res.painterResource(R.drawable.sh_signature),
+                    contentDescription = "Developed by Djamel Benmeddah",
+                    modifier = Modifier.fillMaxWidth(),
+                    contentScale = androidx.compose.ui.layout.ContentScale.FillWidth,
+                )
+            }
+            item {
                 Card(
                     onClick = { about = true },
                     modifier = Modifier.fillMaxWidth(),

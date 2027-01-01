@@ -130,7 +130,7 @@ class MainActivity : ComponentActivity() {
                                         scenario?.let(::FakeDeviceSource) ?: AdbDeviceSource(applicationContext),
                                         AndroidPhoneStorage(applicationContext),
                                         // The Play build has none: Play updates it (Store.kt, per flavor).
-                                        updates = if (scenario != null) null else updates(applicationContext, installedVersion()),
+                                        updates = null, // The upstream update check would offer another app.
                                         folds = FoldBook(File(filesDir, "folds.properties")),
                                         keyHaptics = KeyHaptics(File(filesDir, "remote.properties")),
                                         gates = FoldBook(File(filesDir, "gates.properties")),
@@ -145,6 +145,7 @@ class MainActivity : ComponentActivity() {
                         CompositionLocalProvider(LocalNow provides now) { TellyscopeApp(vm) }
                     }
                 }
+                app.tellyscope.ui.SmartHandIntro()
             }
         }
     }
