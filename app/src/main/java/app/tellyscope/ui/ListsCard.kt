@@ -473,7 +473,7 @@ fun AboutDialog(commit: String?, onDismiss: () -> Unit, version: String = instal
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Image(painterResource(R.drawable.secreto_icon_foreground), contentDescription = null, Modifier.size(48.dp))
+                    Image(painterResource(R.drawable.sh_icon), contentDescription = null, Modifier.size(48.dp))
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Text(stringResource(R.string.app_name), style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.semantics { heading() })

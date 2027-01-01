@@ -98,10 +98,10 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
-        // Default UI is light Ocean Blue, independent of the system's dark-mode preference.
+        // SmartHand is always dark.
         enableEdgeToEdge(
-            statusBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
-            navigationBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
         )
         // Real TVs by default. Launch with `--es scenario fake|empty|noallow` to run on
         // made-up data: the full app, the empty-scan guide, or the Allow timeout.
@@ -116,7 +116,7 @@ class MainActivity : ComponentActivity() {
         val showWelcome = scenario == null && !welcomed.exists() && File(filesDir, "devices.tsv").length() == 0L
         setContent {
             TellyscopeTheme {
-                var welcome by rememberSaveable { mutableStateOf(showWelcome) }
+                var welcome by rememberSaveable { mutableStateOf(false) }
                 if (welcome) {
                     val done = { welcomed.createNewFile(); welcome = false }
                     WelcomeScreen(askLocalNetwork = Build.VERSION.SDK_INT >= 37, onContinue = done, onSkip = done)

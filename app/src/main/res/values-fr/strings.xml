@@ -2,14 +2,14 @@
 <!-- SPDX-License-Identifier: GPL-3.0-only -->
 <resources>
     <string name="welcome_skip">Passer</string>
-    <string name="welcome_title">Bienvenue dans Secreto TV Manager</string>
+    <string name="welcome_title">Bienvenue dans SmartHand</string>
     <string name="welcome_text">Consultez les applications actives sur votre Android TV et désactivez celles dont vous n’avez pas besoin. Depuis votre téléphone, en Wi-Fi.</string>
     <string name="welcome_step_1">Activez le débogage sur votre téléviseur. L’écran suivant explique comment faire selon sa marque.</string>
-    <string name="welcome_step_2">Secreto TV Manager trouve votre téléviseur sur votre réseau Wi-Fi.</string>
+    <string name="welcome_step_2">SmartHand trouve votre téléviseur sur votre réseau Wi-Fi.</string>
     <string name="welcome_step_3">Saisissez le code affiché sur le téléviseur ou choisissez Autoriser lorsqu’il vous le demande.</string>
     <string name="permission_title">Trouver les téléviseurs sur votre Wi-Fi</string>
-    <string name="permission_local_network_text">Android demande votre accord avant de communiquer avec les appareils de votre réseau Wi-Fi. Secreto TV Manager se connecte uniquement aux téléviseurs que vous choisissez.</string>
-    <string name="permission_denied">Sans cette autorisation, Secreto TV Manager ne peut voir aucun téléviseur. Dans les paramètres, ouvrez Autorisations → Appareils à proximité et choisissez Autoriser.</string>
+    <string name="permission_local_network_text">Android demande votre accord avant de communiquer avec les appareils de votre réseau Wi-Fi. SmartHand se connecte uniquement aux téléviseurs que vous choisissez.</string>
+    <string name="permission_denied">Sans cette autorisation, SmartHand ne peut voir aucun téléviseur. Dans les paramètres, ouvrez Autorisations → Appareils à proximité et choisissez Autoriser.</string>
     <string name="permission_open_settings">Ouvrir les paramètres</string>
     <string name="permission_ask_again">Redemander</string>
     <string name="screen_done">Terminé</string>
@@ -68,10 +68,10 @@
     <string name="scan_continue">Continuer</string>
     <string name="scan_looking_first">Recherche de votre téléviseur…</string>
     <string name="scan_looking_more">Recherche d’autres téléviseurs…</string>
-    <string name="scan_none_yet">Aucun téléviseur pour le moment. Secreto TV Manager relancera la recherche bientôt.</string>
+    <string name="scan_none_yet">Aucun téléviseur pour le moment. SmartHand relancera la recherche bientôt.</string>
     <string name="scan_again">Relancer la recherche</string>
     <string name="scan_off_wifi_title">Ce téléphone n’est pas connecté au Wi-Fi</string>
-    <string name="scan_off_wifi_text">Rejoignez le Wi-Fi du téléviseur. Secreto TV Manager relancera la recherche dès la connexion.</string>
+    <string name="scan_off_wifi_text">Rejoignez le Wi-Fi du téléviseur. SmartHand relancera la recherche dès la connexion.</string>
     <string name="scan_open_wifi">Ouvrir les paramètres Wi-Fi</string>
     <string name="scan_ip_hint">Sur le téléviseur : Paramètres → Réseau → votre Wi-Fi.</string>
     <string name="scan_subnet">Votre Wi-Fi : %1$s</string>
@@ -93,7 +93,7 @@
     <string name="connect_check_restart">Certains téléviseurs désactivent le débogage après un redémarrage. Réactivez-le.</string>
     <string name="connect_cant_reach">Impossible de joindre le téléviseur</string>
     <string name="connect_off_wifi">Ce téléphone n’est pas en Wi-Fi. Rejoignez le Wi-Fi du téléviseur, puis réessayez.</string>
-    <string name="connect_off_wifi_waiting">Ce téléphone n’est pas en Wi-Fi. Rejoignez le Wi-Fi du téléviseur. Secreto TV Manager reprendra dès la connexion.</string>
+    <string name="connect_off_wifi_waiting">Ce téléphone n’est pas en Wi-Fi. Rejoignez le Wi-Fi du téléviseur. SmartHand reprendra dès la connexion.</string>
     <string name="connect_waiting_wifi">En attente du Wi-Fi…</string>
     <string name="connect_tv_silent">Le téléphone est en Wi-Fi, mais le téléviseur n’a pas répondu.</string>
     <string name="connect_check_on">Le téléviseur est-il allumé ? Certains quittent le Wi-Fi en veille.</string>
@@ -140,7 +140,7 @@
     <string name="guide_done">Terminé</string>
     <string name="guide_tip_same_wifi">Gardez le téléphone et le téléviseur sur le même Wi-Fi. Les réseaux invités isolent souvent les appareils.</string>
     <string name="guide_tip_debugging_off">Le débogage s’est désactivé ? Certains téléviseurs le réinitialisent après un redémarrage. Réactivez-le pour retrouver le téléviseur.</string>
-    <string name="guide_tip_vega">Toujours aucune option pour les développeurs après 7 appuis ? Les nouveaux Fire TV sous Vega OS ne sont pas sous Android et sont incompatibles avec Secreto TV Manager.</string>
+    <string name="guide_tip_vega">Toujours aucune option pour les développeurs après 7 appuis ? Les nouveaux Fire TV sous Vega OS ne sont pas sous Android et sont incompatibles avec SmartHand.</string>
     <string name="guide_tip_by_ip">Toujours rien ? Ajoutez le téléviseur avec l’adresse IP indiquée dans ses paramètres réseau.</string>
     <string name="guide_help_title">Vous ne trouvez pas votre téléviseur ?</string>
     <string name="guide_add_by_ip">Ajouter par adresse IP</string>
@@ -185,17 +185,17 @@
     <string name="access_show_more">Afficher plus</string>
     <string name="access_back_to_tv">Retour à la page du téléviseur</string>
     <string name="access_checking">Vérification…</string>
-    <string name="settings_share_text">Secreto TV Manager gère votre Android TV depuis votre téléphone : applications, allègement, télécommande et fichiers en Wi-Fi. Source officielle : %1$s</string>
+    <string name="settings_share_text">SmartHand gère votre Android TV depuis votre téléphone : applications, allègement, télécommande et fichiers en Wi-Fi. Source officielle : %1$s</string>
     <string name="settings_title">Paramètres</string>
     <string name="settings_back_to_tv">Retour à la page du téléviseur</string>
     <string name="settings_check_updates">Rechercher des mises à jour</string>
-    <string name="settings_check_updates_alpha">Toutes les 5 minutes sur les versions alpha, vérifie les versions stables publiées de Secreto TV Manager sur son GitHub officiel. Aucun APK n’est téléchargé.</string>
-    <string name="settings_check_updates_release">Toutes les 30 minutes, vérifie les versions officielles de Secreto TV Manager sur GitHub. Aucun APK n’est téléchargé ni installé.</string>
+    <string name="settings_check_updates_alpha">Toutes les 5 minutes sur les versions alpha, vérifie les versions stables publiées de SmartHand sur son GitHub officiel. Aucun APK n’est téléchargé.</string>
+    <string name="settings_check_updates_release">Toutes les 30 minutes, vérifie les versions officielles de SmartHand sur GitHub. Aucun APK n’est téléchargé ni installé.</string>
     <string name="settings_key_haptics">Vibrer à chaque touche</string>
     <string name="settings_key_haptics_text">Une courte vibration pour chaque touche de la télécommande.</string>
     <string name="settings_report">Signaler un problème</string>
-    <string name="settings_report_text">Ouvre un ticket sur le GitHub de Secreto TV Manager. Vous voyez le texte avant l’envoi.</string>
-    <string name="settings_share_hint">Partager le lien du dépôt GitHub officiel de Secreto TV Manager.</string>
+    <string name="settings_report_text">Ouvre un ticket sur le GitHub de SmartHand. Vous voyez le texte avant l’envoi.</string>
+    <string name="settings_share_hint">Partager le lien du dépôt GitHub officiel de SmartHand.</string>
     <string name="settings_whats_new">Nouveautés</string>
     <string name="settings_whats_new_text">Les changements de cette version et des précédentes.</string>
     <string name="whats_new_back">Retour aux paramètres</string>
@@ -203,7 +203,7 @@
     <string name="whats_new_new">Nouveau</string>
     <string name="whats_new_improved">Amélioré</string>
     <string name="whats_new_fixed">Corrigé</string>
-    <string name="whats_new_update_out">Secreto TV Manager %1$s est disponible</string>
+    <string name="whats_new_update_out">SmartHand %1$s est disponible</string>
     <string name="whats_new_you_have">Vous avez la version %1$s.</string>
     <string name="whats_new_update">Mettre à jour</string>
     <string name="whats_new_not_installed">Non installée</string>
@@ -264,7 +264,7 @@
     <string name="logged_out_connect_again">Se reconnecter</string>
     <string name="logged_out_causes_title">Causes possibles</string>
     <string name="logged_out_cause">•  %1$s</string>
-    <string name="update_title">Secreto TV Manager %1$s est disponible</string>
+    <string name="update_title">SmartHand %1$s est disponible</string>
     <string name="update_no_notes">Aucune note de version.</string>
     <string name="update_more_notes">…et plus sur GitHub</string>
     <string name="update_download">Télécharger l’APK</string>
@@ -318,16 +318,16 @@
     <string name="device_percent">%1$d%%</string>
     <string name="device_disable_title">Désactiver %1$s ?</string>
     <string name="device_cancel">Annuler</string>
-    <string name="device_restore_text">Réactive toutes les applications désactivées par Secreto TV Manager sur ce téléviseur. Celles déjà désactivées avant sa première modification le restent.</string>
+    <string name="device_restore_text">Réactive toutes les applications désactivées par SmartHand sur ce téléviseur. Celles déjà désactivées avant sa première modification le restent.</string>
     <string name="device_restore_button">Rétablir</string>
     <string name="device_rename_title">Renommer ce téléviseur</string>
     <string name="device_rename_text">Ce nom est visible uniquement sur ce téléphone. Rien ne change sur le téléviseur.</string>
     <string name="device_save">Enregistrer</string>
     <string name="device_forget_title">Oublier %1$s ?</string>
-    <string name="device_forget_text">Secreto TV Manager cesse de s’y reconnecter et le retire de ce téléphone. Rien ne change sur le téléviseur. Vous pourrez l’ajouter à nouveau.</string>
+    <string name="device_forget_text">SmartHand cesse de s’y reconnecter et le retire de ce téléphone. Rien ne change sur le téléviseur. Vous pourrez l’ajouter à nouveau.</string>
     <string name="device_forget">Oublier</string>
     <string name="device_not_allowed_title">Le téléviseur n’a pas autorisé ce téléphone</string>
-    <string name="device_not_allowed_text">L’accès au débogage a été désactivé, réinitialisé ou refusé. Secreto TV Manager a cessé de demander pour éviter les messages répétés.</string>
+    <string name="device_not_allowed_text">L’accès au débogage a été désactivé, réinitialisé ou refusé. SmartHand a cessé de demander pour éviter les messages répétés.</string>
     <string name="device_connect_again">Se reconnecter</string>
     <string name="device_not_allowed_hint">Puis choisissez Autoriser sur le téléviseur et cochez « Toujours autoriser sur cet ordinateur ».</string>
     <string name="device_offline">Hors ligne</string>
@@ -366,17 +366,17 @@
     <string name="lists_optional">facultative : cochez si vous ne l’utilisez pas</string>
     <string name="lists_group_count">%1$d sur %2$d</string>
     <string name="lists_help_add_title">Absent de la liste ? Aidez à ajouter ce téléviseur</string>
-    <string name="lists_help_add_text">Envoyez son modèle et ses applications d’origine à cleanyourtv, la source des listes de Secreto TV Manager. Vous voyez le texte avant l’envoi.</string>
+    <string name="lists_help_add_text">Envoyez son modèle et ses applications d’origine à cleanyourtv, la source des listes de SmartHand. Vous voyez le texte avant l’envoi.</string>
     <string name="lists_help_add_button">Aider à ajouter ce téléviseur</string>
     <string name="lists_not_this_tv">Ce n’est pas ce téléviseur ?</string>
     <string name="lists_disable_text">Chaque application est masquée et arrêtée. Rien n’est supprimé. Vous pourrez les réactiver depuis l’historique.</string>
     <string name="lists_disable_yes">Oui, les désactiver</string>
     <string name="lists_cancel">Annuler</string>
-    <string name="lists_about_title">À propos de Secreto TV Manager</string>
+    <string name="lists_about_title">À propos de SmartHand</string>
     <string name="lists_about_version">Version %1$s</string>
     <string name="lists_about_website">Site du projet d’origine Tellyscope</string>
     <string name="lists_about_demo">Voir la démonstration sur YouTube</string>
-    <string name="lists_about_licence">Secreto TV Manager est basé sur Tellyscope. Copyright © 2026 Tellyscope contributors. Logiciel libre sous GNU GPL v3.</string>
+    <string name="lists_about_licence">SmartHand est basé sur Tellyscope. Copyright © 2026 Tellyscope contributors. Logiciel libre sous GNU GPL v3.</string>
     <string name="lists_about_lists_commit">Listes adaptées de cleanyourtv par Gathin (licence MIT), commit %1$s.</string>
     <string name="lists_about_lists_pending">Les listes seront adaptées de cleanyourtv par Gathin (licence MIT) après téléchargement.</string>
     <string name="lists_about_libraries">Utilise Kadb (Apache 2.0) et spake2-java (GPL v3). Textes complets des licences dans le fichier NOTICE.</string>
@@ -446,11 +446,11 @@
     <string name="copy_install_update">Mettre à jour</string>
     <string name="copy_install_reinstall">Réinstaller</string>
     <string name="copy_install_downgrade">Installer une version antérieure</string>
-    <string name="copy_install_keep_open">Gardez Secreto TV Manager ouvert jusqu’à la fin.</string>
+    <string name="copy_install_keep_open">Gardez SmartHand ouvert jusqu’à la fin.</string>
     <string name="copy_tweaks">Réglages du téléviseur</string>
     <string name="copy_more">Plus d’options</string>
     <string name="copy_history">Historique</string>
-    <string name="copy_share">Partager Secreto TV Manager</string>
+    <string name="copy_share">Partager SmartHand</string>
     <string name="copy_cancel">Annuler</string>
     <string name="copy_connected_now">Connecté actuellement</string>
     <string name="copy_debloat_done">Allègement terminé</string>
@@ -461,13 +461,13 @@
 
     <string name="copy_home_settings">Paramètres de l’accueil</string>
     <string name="copy_make_home_title">Définir %1$s comme accueil ?</string>
-    <string name="copy_explain_replace_opens">La touche Accueil ouvre %1$s. Pour empêcher le retour automatique, Secreto TV Manager désactive %2$s, le lanceur intégré du téléviseur.</string>
+    <string name="copy_explain_replace_opens">La touche Accueil ouvre %1$s. Pour empêcher le retour automatique, SmartHand désactive %2$s, le lanceur intégré du téléviseur.</string>
     <string name="copy_explain_replace_only">C’est le seul lanceur désactivé. Ceux que vous avez ajoutés restent actifs et disponibles à tout moment.</string>
     <string name="copy_explain_replace_undo">Annuler dans l’historique réactive %1$s.</string>
     <string name="copy_google_features">Certaines fonctions Google TV, comme la rangée Applications et l’onglet En direct, font partie de %1$s et disparaissent avec lui.</string>
     <string name="copy_next_service">Vous choisirez ensuite d’activer ou non son service d’accessibilité.</string>
-    <string name="copy_explain_leave_turns_on">Secreto TV Manager réactive %1$s et l’ouvre avec la touche Accueil.</string>
-    <string name="copy_explain_leave_makes">Secreto TV Manager ouvre %1$s avec la touche Accueil.</string>
+    <string name="copy_explain_leave_turns_on">SmartHand réactive %1$s et l’ouvre avec la touche Accueil.</string>
+    <string name="copy_explain_leave_makes">SmartHand ouvre %1$s avec la touche Accueil.</string>
     <string name="copy_explain_leave_service">Cela désactive aussi le service d’accessibilité de %1$s, qui reprendrait sinon la touche Accueil.</string>
     <string name="copy_explain_leave_stays">%1$s reste installé et actif. Vous pouvez le redéfinir comme accueil à tout moment.</string>
     <string name="copy_explain_leave_undo">Annuler dans l’historique rétablit %1$s comme accueil.</string>
@@ -508,10 +508,10 @@
     <string name="copy_download_directly">Télécharger directement</string>
     <string name="copy_install_home">Installer un écran d’accueil</string>
     <string name="copy_install_it">Installer sur votre téléviseur</string>
-    <string name="copy_install_it_text">La page de %1$s est ouverte dans le Play Store du téléviseur. Sélectionnez Installer avec la télécommande. Secreto TV Manager continue automatiquement après l’installation.</string>
+    <string name="copy_install_it_text">La page de %1$s est ouverte dans le Play Store du téléviseur. Sélectionnez Installer avec la télécommande. SmartHand continue automatiquement après l’installation.</string>
     <string name="copy_store_on">Play Store sur %1$s</string>
     <string name="copy_waiting_install">En attente de l’installation…</string>
-    <string name="copy_downloads_take">Le téléchargement peut prendre une minute. Secreto TV Manager ne voit que sa fin, pas sa progression.</string>
+    <string name="copy_downloads_take">Le téléchargement peut prendre une minute. SmartHand ne voit que sa fin, pas sa progression.</string>
     <string name="copy_open_store_again">Rouvrir le Play Store</string>
     <string name="copy_make_it_home">Définir comme écran d’accueil ?</string>
     <string name="copy_is_installed">%1$s est installé.</string>
@@ -519,20 +519,20 @@
     <string name="copy_launcher_installed">%1$s est installé. Appuyez sur Accueil pour le choisir.</string>
     <string name="copy_launcher_is_home">%1$s est déjà votre accueil.</string>
     <string name="copy_no_store">Le Play Store ne s’est pas ouvert</string>
-    <string name="copy_no_store_text">%1$s n’a pas ouvert le Play Store. Ouvrez-le sur le téléviseur et recherchez %2$s. Secreto TV Manager continue automatiquement après l’installation.</string>
+    <string name="copy_no_store_text">%1$s n’a pas ouvert le Play Store. Ouvrez-le sur le téléviseur et recherchez %2$s. SmartHand continue automatiquement après l’installation.</string>
     <string name="copy_choose_another">Choisir un autre</string>
     <string name="copy_not_installed">%1$s n’est pas installé</string>
     <string name="copy_wasnt_installed">%1$s n’a pas été installé</string>
     <string name="copy_not_installed_text">Le Play Store s’est fermé avant la fin. Si l’application est indisponible pour ce téléviseur, choisissez un autre lanceur.</string>
 
-    <string name="copy_fire_install_text">Un accueil sans publicité. Secreto TV Manager l’installe pour vous ; aucune action nécessaire sur le téléviseur.</string>
-    <string name="copy_downloads_from">Secreto TV Manager télécharge %1$s depuis la page officielle des versions du développeur :</string>
+    <string name="copy_fire_install_text">Un accueil sans publicité. SmartHand l’installe pour vous ; aucune action nécessaire sur le téléviseur.</string>
+    <string name="copy_downloads_from">SmartHand télécharge %1$s depuis la page officielle des versions du développeur :</string>
     <string name="copy_release">Version %1$s · %2$s</string>
     <string name="copy_where_from">Origine</string>
-    <string name="copy_signed_check">Secreto TV Manager vérifie la signature du développeur de %1$s avant l’installation sur le téléviseur.</string>
+    <string name="copy_signed_check">SmartHand vérifie la signature du développeur de %1$s avant l’installation sur le téléviseur.</string>
     <string name="copy_download_and_install">Télécharger et installer</string>
     <string name="copy_download_directly_title">Télécharger %1$s directement ?</string>
-    <string name="copy_direct_check">Secreto TV Manager vérifie la signature du développeur. Il ne recherche pas de code malveillant. L’application ne se mettra pas à jour automatiquement.</string>
+    <string name="copy_direct_check">SmartHand vérifie la signature du développeur. Il ne recherche pas de code malveillant. L’application ne se mettra pas à jour automatiquement.</string>
     <string name="copy_store_safer">Le Play Store est plus sûr et assure les mises à jour.</string>
     <string name="copy_download_anyway">Télécharger quand même</string>
     <string name="copy_store_instead">Obtenez-le plutôt sur le Play Store du téléviseur.</string>
@@ -554,10 +554,10 @@
     <string name="copy_keep_downloading">Continuer le téléchargement</string>
     <string name="copy_installing_on">Installation sur %1$s…</string>
 
-    <string name="copy_not_projectivy_text">Le fichier GitHub ne correspondait pas au paquet ou à la signature de Projectivy. Secreto TV Manager n’a rien installé.</string>
+    <string name="copy_not_projectivy_text">Le fichier GitHub ne correspondait pas au paquet ou à la signature de Projectivy. SmartHand n’a rien installé.</string>
 
-    <string name="copy_not_projectivy_file_text">Le paquet ou la signature ne correspondait pas à Projectivy. Secreto TV Manager n’a rien installé.</string>
-    <string name="copy_cant_read_file">Secreto TV Manager n’a pas pu lire ce fichier. Choisissez-le ou téléchargez-le à nouveau.</string>
+    <string name="copy_not_projectivy_file_text">Le paquet ou la signature ne correspondait pas à Projectivy. SmartHand n’a rien installé.</string>
+    <string name="copy_cant_read_file">SmartHand n’a pas pu lire ce fichier. Choisissez-le ou téléchargez-le à nouveau.</string>
     <string name="copy_cant_install">Impossible d’installer %1$s</string>
     <string name="copy_no_download">Impossible de télécharger %1$s</string>
     <string name="copy_no_download_offline">GitHub est inaccessible. Vérifiez Internet sur le téléphone et réessayez.</string>
@@ -565,8 +565,8 @@
     <string name="copy_no_download_limited">GitHub limite temporairement les téléchargements sur votre réseau. Réessayez plus tard ou téléchargez vous-même.</string>
     <string name="copy_or_yourself">Ou télécharger vous-même</string>
     <string name="copy_yourself_page">Téléchargez le fichier .apk depuis la page des versions dans votre navigateur.</string>
-    <string name="copy_yourself_pick_file">Revenez et choisissez %1$s. Secreto TV Manager vérifie Projectivy avant installation.</string>
-    <string name="copy_yourself_pick">Revenez et choisissez le fichier. Secreto TV Manager vérifie Projectivy avant installation.</string>
+    <string name="copy_yourself_pick_file">Revenez et choisissez %1$s. SmartHand vérifie Projectivy avant installation.</string>
+    <string name="copy_yourself_pick">Revenez et choisissez le fichier. SmartHand vérifie Projectivy avant installation.</string>
     <string name="copy_latest_release">Dernière version</string>
     <string name="copy_pick_downloaded">Choisir le fichier téléchargé</string>
     <string name="copy_pick_another">Choisir un autre fichier</string>
@@ -586,11 +586,11 @@
     <string name="copy_size_mb_whole">%1$d Mo</string>
     <string name="copy_size_kb">%1$d Ko</string>
     <string name="copy_uninstall_title">Désinstaller %1$s ?</string>
-    <string name="copy_uninstall_home_intro">%1$s est votre accueil. Avant de le supprimer, Secreto TV Manager :</string>
+    <string name="copy_uninstall_home_intro">%1$s est votre accueil. Avant de le supprimer, SmartHand :</string>
     <string name="copy_uninstall_home_back">1. Rétablit %1$s comme accueil et le réactive si nécessaire.</string>
     <string name="copy_uninstall_home_service">2. Désactive le service d’accessibilité de %1$s.</string>
     <string name="copy_uninstall_home_remove">%1$d. Le désinstalle avec toutes ses données. Cette action est irréversible.</string>
-    <string name="copy_uninstall_home_fails">Si une étape échoue, Secreto TV Manager s’arrête, indique laquelle et ne désinstalle rien.</string>
+    <string name="copy_uninstall_home_fails">Si une étape échoue, SmartHand s’arrête, indique laquelle et ne désinstalle rien.</string>
     <string name="copy_system">Système</string>
     <string name="copy_system_why">Nécessaire au téléviseur · modification impossible</string>
     <string name="copy_gate_title">Toute la liste est désactivée</string>
@@ -603,9 +603,9 @@
     <string name="copy_reading_apps_line">Cela prend quelques secondes.</string>
     <string name="copy_tv_offline">Téléviseur hors ligne</string>
     <string name="copy_running_offline">Les applications actives apparaîtront après connexion au téléviseur.</string>
-    <string name="copy_logged_out_why">Le téléviseur a révoqué l’accès de ce téléphone. Secreto TV Manager a cessé les demandes jusqu’à votre reconnexion.</string>
+    <string name="copy_logged_out_why">Le téléviseur a révoqué l’accès de ce téléphone. SmartHand a cessé les demandes jusqu’à votre reconnexion.</string>
     <string name="copy_logged_out_cause_revoke">La révocation des autorisations de débogage USB a été sélectionnée sur le téléviseur.</string>
-    <string name="copy_logged_out_cause_remove">La suppression des autres accès a été utilisée depuis un autre téléphone ou une autre version de Secreto TV Manager sur ce téléphone.</string>
+    <string name="copy_logged_out_cause_remove">La suppression des autres accès a été utilisée depuis un autre téléphone ou une autre version de SmartHand sur ce téléphone.</string>
     <string name="copy_logged_out_of">Accès révoqué à %1$s</string>
     <string name="copy_logged_out_just_now">Accès révoqué à l’instant</string>
     <string name="copy_logged_out_today">Accès révoqué aujourd’hui, %1$s</string>
@@ -644,12 +644,12 @@
     <string name="copy_cancelled_send">Annulé. Aucun fichier laissé sur le téléviseur.</string>
     <string name="copy_cancelled_save">Annulé. Rien n’a été enregistré.</string>
     <string name="copy_cant_read">Impossible de lire ce fichier sur votre téléphone.</string>
-    <string name="copy_cant_undo">Cette version de Secreto TV Manager ne peut pas annuler ce réglage.</string>
+    <string name="copy_cant_undo">Cette version de SmartHand ne peut pas annuler ce réglage.</string>
     <string name="copy_files_lost">Impossible de lire ce dossier. Vérifiez la connexion du téléviseur.</string>
     <string name="copy_key_refused">Le téléviseur a refusé cette touche.</string>
     <string name="copy_type_refused">Texte refusé. Sélectionnez d’abord un champ de texte sur le téléviseur, puis renvoyez.</string>
     <string name="copy_remote_lost">Connexion perdue. Vérifiez que le téléviseur est allumé et connecté.</string>
-    <string name="copy_no_update_screen">Aucun écran de mise à jour accessible par Secreto TV Manager. Regardez dans Système ou À propos sur le téléviseur.</string>
+    <string name="copy_no_update_screen">Aucun écran de mise à jour accessible par SmartHand. Regardez dans Système ou À propos sur le téléviseur.</string>
     <string name="copy_updates_opened">Écran de mise à jour ouvert sur le téléviseur. Consultez-le pour rechercher les mises à jour.</string>
     <string name="copy_reboot_refused">Redémarrage refusé. Utilisez la télécommande ou le bouton d’alimentation du téléviseur.</string>
     <string name="copy_reboot_ignored">Le téléviseur n’a pas redémarré. Utilisez sa télécommande ou son bouton d’alimentation.</string>
@@ -660,7 +660,7 @@
     <string name="copy_screen_on">Écran allumé</string>
     <string name="copy_screen_off_wake">une touche pour réveiller</string>
     <string name="copy_screen_off_tip">Éteint l’image du téléviseur. La connexion reste active ; toute touche le réveille.</string>
-    <string name="copy_screen_off_refused">Ce téléviseur ne peut pas éteindre son image via Secreto TV Manager.</string>
+    <string name="copy_screen_off_refused">Ce téléviseur ne peut pas éteindre son image via SmartHand.</string>
     <string name="copy_screen_on_refused">L’image n’est pas revenue. Réessayez ou redémarrez le téléviseur.</string>
     <string name="copy_cant_type_empty">Saisissez d’abord du texte.</string>
     <string name="copy_cant_type_one_line">Le téléviseur n’accepte qu’une ligne à la fois.</string>
@@ -668,9 +668,9 @@
     <string name="copy_cant_type_percent_s" formatted="false">Le téléviseur interprète « %s » comme un espace et ne peut donc pas le saisir.</string>
     <string name="copy_remote_restart">Redémarrer le téléviseur</string>
     <string name="copy_reboot_title">Redémarrer le téléviseur ?</string>
-    <string name="copy_reboot_text">Le téléviseur s’éteint puis se rallume. Secreto TV Manager se reconnecte automatiquement, généralement en une minute.</string>
+    <string name="copy_reboot_text">Le téléviseur s’éteint puis se rallume. SmartHand se reconnecte automatiquement, généralement en une minute.</string>
     <string name="copy_restarting_title">Redémarrage…</string>
-    <string name="copy_restarting_text">Le téléviseur redémarre. Secreto TV Manager se reconnectera automatiquement.</string>
+    <string name="copy_restarting_text">Le téléviseur redémarre. SmartHand se reconnectera automatiquement.</string>
     <string name="copy_restart_late_title">Le téléviseur n’est pas encore revenu</string>
     <string name="copy_restart_late_status">Toujours absent</string>
     <string name="copy_restart_late_text">Une minute s’est écoulée. Certains téléviseurs prennent plus de temps. Réessayer attend une minute de plus.</string>
@@ -683,14 +683,14 @@
     <string name="copy_not_on_tv">%1$s n’est pas sur ce téléviseur. Installez-le depuis son Play Store.</string>
     <string name="copy_cant_open">Impossible d’ouvrir %1$s. S’il est désactivé, réactivez-le dans Applications.</string>
     <string name="copy_left_dock_one">%1$s a été désinstallé. Sa touche a été retirée de la télécommande.</string>
-    <string name="copy_restarting_soon">Secreto TV Manager se reconnecte automatiquement au retour du téléviseur, généralement en quelques minutes.</string>
+    <string name="copy_restarting_soon">SmartHand se reconnecte automatiquement au retour du téléviseur, généralement en quelques minutes.</string>
     <string name="copy_restarting_long">Cela prend du temps. Certains téléviseurs désactivent le débogage réseau au redémarrage. Réactivez-le dans les options pour les développeurs si nécessaire.</string>
     <string name="copy_dns_title">Bloquer les publicités avec le DNS privé</string>
     <string name="copy_dns_state_on">Activé : %1$s</string>
     <string name="copy_dns_state_off">Désactivé. Activez pour bloquer publicités et traqueurs dans toutes les applications.</string>
     <string name="copy_dns_too_old">Nécessite Android 9 ou plus récent. Ce téléviseur est trop ancien.</string>
     <string name="copy_dns_dialog">Bloquer les publicités sur tout le téléviseur ?</string>
-    <string name="copy_dns_text">Le téléviseur utilisera ce fournisseur DNS antipublicité. AdGuard est gratuit et sans compte. Secreto TV Manager vérifie la résolution des adresses et restaure le réglage en cas d’échec. Annulation dans l’historique.</string>
+    <string name="copy_dns_text">Le téléviseur utilisera ce fournisseur DNS antipublicité. AdGuard est gratuit et sans compte. SmartHand vérifie la résolution des adresses et restaure le réglage en cas d’échec. Annulation dans l’historique.</string>
     <string name="copy_dns_field">Fournisseur DNS</string>
     <string name="copy_dns_bad">Saisissez un nom d’hôte comme dns.adguard-dns.com. Une adresse IP ne convient pas ici.</string>
     <string name="copy_dns_confirm">Activer</string>
@@ -720,7 +720,7 @@
     <string name="copy_request_waiting">En attente de la demande du téléviseur</string>
     <string name="copy_press_ok">Appuyez sur OK sur le téléviseur</string>
     <string name="copy_warning_title">Un autre ordinateur est connecté à ce téléviseur</string>
-    <string name="copy_warning_text">Il peut installer ou supprimer des applications, lire les fichiers et contrôler l’écran, comme Secreto TV Manager.</string>
+    <string name="copy_warning_text">Il peut installer ou supprimer des applications, lire les fichiers et contrôler l’écran, comme SmartHand.</string>
     <string name="copy_its_mine">C’est le mien</string>
     <string name="copy_remove_access">Supprimer tous les autres accès…</string>
     <string name="copy_who_has_access">Qui a accès</string>
@@ -758,7 +758,7 @@
     <string name="copy_disabling">Désactivation…</string>
     <string name="copy_disabling_note">Rien n’est supprimé. Réactivation possible depuis l’historique.</string>
     <string name="copy_still_on">%1$s est toujours actif</string>
-    <string name="copy_still_off_text">Tout rétablir réactive ces applications. Celles déjà désactivées avant la première modification de Secreto TV Manager le restent.</string>
+    <string name="copy_still_off_text">Tout rétablir réactive ces applications. Celles déjà désactivées avant la première modification de SmartHand le restent.</string>
     <string name="copy_on_tv">Une application de ce téléviseur</string>
     <string name="copy_access_intro">Tout ordinateur autorisé à utiliser ADB peut installer ou supprimer des applications, lire les fichiers et contrôler l’écran.</string>
     <string name="copy_this_phone">Ce téléphone</string>
@@ -769,14 +769,14 @@
     <string name="copy_waiting_text">Une demande apparaît sur le téléviseur. L’appareil ne peut rien faire avant votre autorisation. Ce n’est pas le vôtre ? Refusez.</string>
     <string name="copy_answer">Répondre</string>
     <string name="copy_new_chip">Nouveau</string>
-    <string name="copy_new_key_text">Autorisé pendant que Secreto TV Manager ne surveillait pas. Inconnu ? Supprimez les autres accès.</string>
+    <string name="copy_new_key_text">Autorisé pendant que SmartHand ne surveillait pas. Inconnu ? Supprimez les autres accès.</string>
     <string name="copy_allowed_computers">Ordinateurs autorisés</string>
     <string name="copy_unnamed_computer">Ordinateur sans nom</string>
     <string name="copy_cant_check_connected">Ce téléviseur n’indique pas les appareils connectés.</string>
     <string name="copy_cant_check_allowed">Ce téléviseur ne fournit pas la liste des ordinateurs autorisés.</string>
     <string name="copy_nobody_allowed">Aucun ordinateur autorisé. Le prochain devra être autorisé sur le téléviseur.</string>
     <string name="copy_access_foot_link">Le téléviseur ne relie pas les connexions aux ordinateurs autorisés. Si une adresse est inconnue, supprimez les autres accès.</string>
-    <string name="copy_access_foot_all">Android ne peut pas retirer un seul ordinateur : tous seront retirés, puis vous autoriserez Secreto TV Manager à nouveau.</string>
+    <string name="copy_access_foot_all">Android ne peut pas retirer un seul ordinateur : tous seront retirés, puis vous autoriserez SmartHand à nouveau.</string>
     <string name="copy_never_seen">Jamais vu</string>
     <string name="copy_last_seen_just_now">Vu à l’instant</string>
     <string name="copy_last_seen_today">Vu aujourd’hui, %1$s</string>
@@ -785,7 +785,7 @@
     <string name="copy_remove_title">Supprimer tous les autres accès</string>
     <string name="copy_confirm_title">Supprimer tous les autres accès ?</string>
     <string name="copy_confirm_text">Tous les ordinateurs autorisés perdent l’accès, les vôtres aussi. Ils devront être autorisés à nouveau.</string>
-    <string name="copy_confirm_remote">Secreto TV Manager se reconnecte immédiatement. Gardez la télécommande à portée : le téléviseur demandera d’autoriser ce téléphone.</string>
+    <string name="copy_confirm_remote">SmartHand se reconnecte immédiatement. Gardez la télécommande à portée : le téléviseur demandera d’autoriser ce téléphone.</string>
     <string name="copy_confirm_button">Supprimer les accès</string>
     <string name="copy_revoking">Suppression des accès…</string>
     <string name="copy_allow_title">Autoriser ce téléphone sur le téléviseur</string>
@@ -800,25 +800,25 @@
     <string name="copy_ask_again">Redemander au téléviseur</string>
     <string name="copy_checking">Vérification du téléviseur…</string>
     <string name="copy_done_title">Seul ce téléphone a accès</string>
-    <string name="copy_done_text">Secreto TV Manager a vérifié : ce téléphone est le seul ordinateur autorisé et aucun autre appareil n’est connecté.</string>
+    <string name="copy_done_text">SmartHand a vérifié : ce téléphone est le seul ordinateur autorisé et aucun autre appareil n’est connecté.</string>
     <string name="copy_trust_warning">Autorisez uniquement les ordinateurs et applications de confiance. Ils pourront installer des applications, lire les fichiers et contrôler le téléviseur.</string>
     <string name="copy_back_to">Retour à %1$s</string>
     <string name="copy_still_title">Un autre ordinateur est toujours connecté</string>
-    <string name="copy_still_text">Secreto TV Manager voit encore %1$s sur %2$s. Il a pu se reconnecter. Éteignez-le ou déconnectez-le du réseau et réessayez.</string>
-    <string name="copy_still_open_text">Secreto TV Manager voit encore %1$s sur %2$s. Son accès est supprimé mais la connexion reste ouverte. Redémarrez le téléviseur pour la fermer.</string>
+    <string name="copy_still_text">SmartHand voit encore %1$s sur %2$s. Il a pu se reconnecter. Éteignez-le ou déconnectez-le du réseau et réessayez.</string>
+    <string name="copy_still_open_text">SmartHand voit encore %1$s sur %2$s. Son accès est supprimé mais la connexion reste ouverte. Redémarrez le téléviseur pour la fermer.</string>
     <string name="copy_check_again">Vérifier à nouveau</string>
     <string name="copy_restart_tv">Redémarrer le téléviseur</string>
     <string name="copy_restarting_to_check">Redémarrage du téléviseur…</string>
     <string name="copy_connection_from">une connexion depuis %1$s</string>
     <string name="copy_unconfirmed_title">Accès révoqués sur le téléviseur</string>
-    <string name="copy_unconfirmed_text">Secreto TV Manager ne peut pas vérifier la liste. Confirmez dans les options pour les développeurs du téléviseur.</string>
+    <string name="copy_unconfirmed_text">SmartHand ne peut pas vérifier la liste. Confirmez dans les options pour les développeurs du téléviseur.</string>
     <string name="copy_done">Terminé</string>
-    <string name="copy_manual_intro">Le téléviseur a refusé la demande de Secreto TV Manager. Deux étapes sont nécessaires sur le téléviseur. Ensuite seul ce téléphone pourra utiliser ADB ; vos ordinateurs devront être autorisés à nouveau.</string>
+    <string name="copy_manual_intro">Le téléviseur a refusé la demande de SmartHand. Deux étapes sont nécessaires sur le téléviseur. Ensuite seul ce téléphone pourra utiliser ADB ; vos ordinateurs devront être autorisés à nouveau.</string>
     <string name="copy_manual_step_1">Ouvrir les options pour les développeurs sur le téléviseur</string>
-    <string name="copy_manual_step_1_text">Secreto TV Manager les ouvre. Sinon, allez dans Paramètres → Préférences relatives à l’appareil → Options pour les développeurs.</string>
+    <string name="copy_manual_step_1_text">SmartHand les ouvre. Sinon, allez dans Paramètres → Préférences relatives à l’appareil → Options pour les développeurs.</string>
     <string name="copy_open_on_tv">Ouvrir sur le téléviseur</string>
     <string name="copy_manual_step_2">Choisir « Révoquer les autorisations de débogage USB »</string>
-    <string name="copy_manual_step_2_text">Revenez ici. Secreto TV Manager demandera à nouveau d’autoriser ce téléphone.</string>
+    <string name="copy_manual_step_2_text">Revenez ici. SmartHand demandera à nouveau d’autoriser ce téléphone.</string>
     <string name="copy_manual_done">Autorisations révoquées</string>
     <string name="copy_dev_options_failed">Ouverture impossible. Allez dans Paramètres → Préférences relatives à l’appareil → Options pour les développeurs.</string>
     <string name="copy_devices_title">Appareils connectés</string>
@@ -849,7 +849,7 @@
     <string name="data_protected_tv_inputs_remote">la télécommande ou les entrées HDMI pourraient ne plus fonctionner</string>
     <string name="data_protected_setup_wizard">le téléviseur pourrait rester bloqué au redémarrage</string>
     <string name="data_protected_updates">le téléviseur reçoit ses mises à jour par ce service</string>
-    <string name="data_protected_unknown_home">l’accueil n’a pas été identifié, donc Secreto TV Manager ne modifiera rien</string>
+    <string name="data_protected_unknown_home">l’accueil n’a pas été identifié, donc SmartHand ne modifiera rien</string>
     <string name="data_protected_came_with_tv">préinstallée : seule la désactivation est possible</string>
     <string name="data_protected_disabled_by_tv">désactivée par le téléviseur : réactivation impossible ici</string>
     <string name="data_failed_stop">le téléviseur n’a pas arrêté %1$s</string>
@@ -883,7 +883,7 @@
     <string name="data_dns_stuck">la résolution via %1$s et la restauration du DNS ont échoué. Le téléviseur peut rester hors ligne jusqu’à l’annulation dans l’historique</string>
     <string name="data_lists_not_https">l’adresse doit commencer par https://</string>
     <string name="data_lists_unreachable">adresse inaccessible. Vérifiez-la et vérifiez Internet sur le téléphone</string>
-    <string name="data_lists_not_a_list">cette source n’est pas une liste Secreto TV Manager</string>
+    <string name="data_lists_not_a_list">cette source n’est pas une liste SmartHand</string>
     <string name="data_app_names_system">Système Android</string>
     <string name="data_history_service_off">Service d’accessibilité de %1$s désactivé</string>
     <string name="data_history_reset_undone">Modifications du rétablissement annulées</string>
@@ -897,11 +897,11 @@
     <string name="report_title_new_tv">Aider à ajouter ce téléviseur</string>
     <string name="report_title_problem">Signaler un problème</string>
     <string name="report_subtitle_new_tv">Ouvre le formulaire « My TV » de cleanyourtv sur GitHub</string>
-    <string name="report_subtitle_problem">Ouvre un ticket sur le GitHub de Secreto TV Manager</string>
+    <string name="report_subtitle_problem">Ouvre un ticket sur le GitHub de SmartHand</string>
     <string name="report_close">Fermer</string>
     <string name="report_note_own_account">Vous publiez depuis votre propre compte GitHub.</string>
     <string name="report_note_rest">Le contenu trop long pour le lien peut être ajouté en commentaire après publication.</string>
-    <string name="report_note_nothing_sent">Secreto TV Manager n’envoie rien automatiquement.</string>
+    <string name="report_note_nothing_sent">SmartHand n’envoie rien automatiquement.</string>
     <string name="report_open_github">Ouvrir GitHub</string>
     <string name="report_reading_tv">Lecture du téléviseur…</string>
     <string name="report_no_tv">Aucun téléviseur connecté</string>
@@ -923,7 +923,7 @@
     <string name="report_add_rest_subtitle">En commentaire sur votre dernier ticket sur %1$s</string>
     <string name="report_add_rest_note">Ouvre votre dernier ticket sur %1$s. Si ce n’est pas le bon, choisissez le vôtre dans la liste.</string>
     <string name="report_copy_and_open">Copier et ouvrir votre ticket</string>
-    <string name="report_add_rest_text">Voici le commentaire. GitHub ne peut pas le préremplir depuis un lien. Secreto TV Manager le copie et ouvre votre ticket : collez-le dans le champ de commentaire.</string>
+    <string name="report_add_rest_text">Voici le commentaire. GitHub ne peut pas le préremplir depuis un lien. SmartHand le copie et ouvre votre ticket : collez-le dans le champ de commentaire.</string>
     <string name="report_posted_title">Publié ? Ajoutez le reste en commentaire</string>
     <string name="report_posted_part_cut">Une partie du rapport dépasse la taille du lien. L’ajouter aide à trouver le problème.</string>
     <string name="report_not_now">Pas maintenant</string>
@@ -1057,9 +1057,9 @@
     </plurals>
 
     <plurals name="copy_still_off_title">
-        <item quantity="one">%1$d application désactivée par Secreto TV Manager le reste</item>
-        <item quantity="many">%1$d applications désactivées par Secreto TV Manager le restent</item>
-        <item quantity="other">%1$d applications désactivées par Secreto TV Manager le restent</item>
+        <item quantity="one">%1$d application désactivée par SmartHand le reste</item>
+        <item quantity="many">%1$d applications désactivées par SmartHand le restent</item>
+        <item quantity="other">%1$d applications désactivées par SmartHand le restent</item>
     </plurals>
     <plurals name="copy_others_connected">
         <item quantity="one">%1$d autre appareil connecté</item>
@@ -1142,7 +1142,7 @@
     <!-- SecretoTools fork developer integration. -->
     <string name="developer_about">À propos et développeur</string>
     <string name="developer_version">Version %1$s · build %2$d</string>
-    <string name="developer_credit">Personnalisé et maintenu par SecretoTools</string>
+    <string name="developer_credit">SmartHand · Djamel Benmeddah · Based on Secreto TV Manager (SecretoTools) and Tellyscope · GPL-3.0</string>
     <string name="developer_description">SecretoTools développe et maintient cette version dérivée de Tellyscope, avec son identité visuelle, son thème Ocean Blue et ses traductions arabe et française.</string>
     <string name="developer_website">Site officiel SecretoTools</string>
     <string name="developer_source">Code source de cette version sur GitHub</string>
@@ -1165,7 +1165,7 @@
     <string name="social_open_youtube">Ouvrir SecretofNet sur YouTube</string>
     <string name="social_open_instagram">Ouvrir SecretofNet sur Instagram</string>
     <string name="update_no_published">Aucune mise à jour publiée disponible</string>
-    <string name="whats_new_no_history">Les changements des versions publiées de Secreto TV Manager apparaîtront ici.</string>
+    <string name="whats_new_no_history">Les changements des versions publiées de SmartHand apparaîtront ici.</string>
     <string name="about_by_secreto">par SecretoTools</string>
     <string name="about_credits">Crédits et licences</string>
     <string name="about_show_credits">Afficher les crédits et licences</string>
@@ -1176,17 +1176,17 @@
     <string name="copy_home_screen_of">Écran d’accueil de %1$s</string>
     <string name="copy_picture_failed">Impossible de charger l’image</string>
     <string name="copy_install_launcher">Installer %1$s</string>
-    <string name="copy_fire_pick_text">Un accueil sans publicité. Téléchargez-le dans votre navigateur, puis sélectionnez le fichier ici. Secreto TV Manager l’installe sur le téléviseur.</string>
+    <string name="copy_fire_pick_text">Un accueil sans publicité. Téléchargez-le dans votre navigateur, puis sélectionnez le fichier ici. SmartHand l’installe sur le téléviseur.</string>
     <string name="copy_wrong_apk">Ce téléchargement n’est pas %1$s</string>
-    <string name="copy_wrong_apk_text">Le nom du paquet ou la signature du fichier GitHub ne correspond pas à %1$s. Secreto TV Manager n’a rien installé.</string>
+    <string name="copy_wrong_apk_text">Le nom du paquet ou la signature du fichier GitHub ne correspond pas à %1$s. SmartHand n’a rien installé.</string>
     <string name="copy_wrong_apk_file">Ce fichier n’est pas %1$s</string>
-    <string name="copy_wrong_apk_file_text">Le nom du paquet ou la signature du fichier ne correspond pas à %1$s. Secreto TV Manager n’a rien installé.</string>
+    <string name="copy_wrong_apk_file_text">Le nom du paquet ou la signature du fichier ne correspond pas à %1$s. SmartHand n’a rien installé.</string>
     <string name="copy_unverified_title">Impossible de vérifier la liste des lanceurs</string>
     <string name="copy_unverified_text">Impossible de confirmer que Tellyscope a publié cette liste. Si elle vient de changer, réessayez plus tard. N’installez que si vous faites confiance à la liste et à son signataire.</string>
     <string name="copy_unverified_list">Liste</string>
     <string name="copy_unverified_signer">Signataire (SHA-256)</string>
     <string name="copy_unverified_trust">Je fais confiance à cette liste et à son signataire</string>
-    <string name="copy_off_wifi_line">Connectez-vous au même Wi-Fi que le téléviseur. Secreto TV Manager se reconnectera automatiquement.</string>
+    <string name="copy_off_wifi_line">Connectez-vous au même Wi-Fi que le téléviseur. SmartHand se reconnectera automatiquement.</string>
     <string name="copy_apps_offline">Les applications apparaîtront ici une fois le téléviseur connecté.</string>
     <string name="copy_send_failed_off_wifi">Impossible d’envoyer %1$s. Ce téléphone n’est pas connecté au Wi-Fi.</string>
     <string name="copy_store_opened">%1$s ouvert sur le téléviseur.</string>
@@ -1212,8 +1212,8 @@
     <string name="copy_animations_normal">Les animations sont à la vitesse normale</string>
     <string name="copy_animations_still">Les animations sont toujours à %1$s</string>
     <plurals name="copy_to_put_back"><item quantity="one">%1$d modification à annuler</item><item quantity="other">%1$d modifications à annuler</item><item quantity="many">%1$d modifications à annuler</item></plurals>
-    <plurals name="copy_put_back_title"><item quantity="one">%1$d modification de Secreto TV Manager est encore appliquée</item><item quantity="other">%1$d modifications de Secreto TV Manager sont encore appliquées</item><item quantity="many">%1$d modifications de Secreto TV Manager sont encore appliquées</item></plurals>
-    <string name="copy_put_back_text">Tout restaurer remet ce téléviseur dans son état précédant la première modification de Secreto TV Manager :</string>
+    <plurals name="copy_put_back_title"><item quantity="one">%1$d modification de SmartHand est encore appliquée</item><item quantity="other">%1$d modifications de SmartHand sont encore appliquées</item><item quantity="many">%1$d modifications de SmartHand sont encore appliquées</item></plurals>
+    <string name="copy_put_back_text">Tout restaurer remet ce téléviseur dans son état précédant la première modification de SmartHand :</string>
     <plurals name="copy_restore_on"><item quantity="one">Réactive %1$d application</item><item quantity="other">Réactive %1$d applications</item><item quantity="many">Réactive %1$d applications</item></plurals>
     <plurals name="copy_restore_off"><item quantity="one">Désactive de nouveau %1$d application</item><item quantity="other">Désactive de nouveau %1$d applications</item><item quantity="many">Désactive de nouveau %1$d applications</item></plurals>
     <plurals name="copy_restore_remove"><item quantity="one">Supprime %1$d application rétablie par la réinitialisation</item><item quantity="other">Supprime %1$d applications rétablies par la réinitialisation</item><item quantity="many">Supprime %1$d applications rétablies par la réinitialisation</item></plurals>

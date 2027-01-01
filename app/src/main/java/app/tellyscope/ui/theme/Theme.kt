@@ -72,24 +72,24 @@ private val LightBrand = lightColorScheme(
 )
 
 private val DarkBrand = darkColorScheme(
-    primary = Color(0xFF9ECAFF),
-    onPrimary = Color(0xFF003258),
-    primaryContainer = Color(0xFF00497D),
-    onPrimaryContainer = Color(0xFFD1E4FF),
+    primary = Color(0xFF22D3EE),
+    onPrimary = Color(0xFF00252E),
+    primaryContainer = Color(0xFF0B4A66),
+    onPrimaryContainer = Color(0xFFC8F6FF),
     inversePrimary = Color(0xFF0061A4),
-    secondary = Color(0xFFB6CBE4),
+    secondary = Color(0xFF8AB4FF),
     onSecondary = Color(0xFF193149),
-    secondaryContainer = Color(0xFF2F4861),
+    secondaryContainer = Color(0xFF182A5C),
     onSecondaryContainer = Color(0xFFD6E7FF),
     tertiary = Color(0xFFB3C8E8),
     onTertiary = Color(0xFF1C314B),
-    tertiaryContainer = Color(0xFF334863),
+    tertiaryContainer = Color(0xFF2A1F5E),
     onTertiaryContainer = Color(0xFFD3E4FF),
-    background = Color(0xFF0E141D),
+    background = Color(0xFF040A1F),
     onBackground = Color(0xFFDCE5F0),
-    surface = Color(0xFF0E141D),
+    surface = Color(0xFF040A1F),
     onSurface = Color(0xFFDCE5F0),
-    surfaceVariant = Color(0xFF414C59),
+    surfaceVariant = Color(0xFF16224A),
     onSurfaceVariant = Color(0xFFC1CBD9),
     inverseSurface = Color(0xFFDCE5F0),
     inverseOnSurface = Color(0xFF2C3541),
@@ -100,11 +100,11 @@ private val DarkBrand = darkColorScheme(
     outline = Color(0xFF8B96A5),
     outlineVariant = Color(0xFF414C59),
     surfaceBright = Color(0xFF333C48),
-    surfaceContainer = Color(0xFF19212C),
-    surfaceContainerHigh = Color(0xFF242D38),
-    surfaceContainerHighest = Color(0xFF2E3743),
-    surfaceContainerLow = Color(0xFF17202B),
-    surfaceContainerLowest = Color(0xFF090F17),
+    surfaceContainer = Color(0xFF0D1838),
+    surfaceContainerHigh = Color(0xFF132046),
+    surfaceContainerHighest = Color(0xFF1A2955),
+    surfaceContainerLow = Color(0xFF0A1330),
+    surfaceContainerLowest = Color(0xFF02061A),
     surfaceDim = Color(0xFF0E141D),
     primaryFixed = Color(0xFFD1E4FF),
     primaryFixedDim = Color(0xFF9ECAFF),
@@ -136,7 +136,7 @@ fun TellyscopeTheme(
         dynamic && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
             if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
         dark -> DarkBrand
-        else -> LightBrand
+        else -> DarkBrand
     }
     MaterialExpressiveTheme(
         colorScheme = colors,

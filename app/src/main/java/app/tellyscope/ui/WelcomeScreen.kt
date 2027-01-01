@@ -72,7 +72,7 @@ fun WelcomeScreen(askLocalNetwork: Boolean, onContinue: () -> Unit, onSkip: () -
                 contentAlignment = Alignment.Center,
             ) {
                 // Preserve the complete supplied artwork without cropping its wordmark.
-                Image(painterResource(R.drawable.secreto_icon_foreground), contentDescription = null, Modifier.size(72.dp))
+                Image(painterResource(R.drawable.sh_icon), contentDescription = null, Modifier.size(72.dp))
             }
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)

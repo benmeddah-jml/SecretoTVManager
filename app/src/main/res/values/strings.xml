@@ -56,7 +56,7 @@
     <string name="copy_make_home_title">Make %1$s the home screen?</string>
 
     <!-- explainReplace paragraphs; %1$s the new launcher, %2$s the TV's built-in one -->
-    <string name="copy_explain_replace_opens">Home opens %1$s. To stop the TV switching back by itself, Secreto TV Manager turns off %2$s, the TV\'s built-in launcher.</string>
+    <string name="copy_explain_replace_opens">Home opens %1$s. To stop the TV switching back by itself, SmartHand turns off %2$s, the TV\'s built-in launcher.</string>
     <string name="copy_explain_replace_only">That\'s the only launcher it ever turns off. Launchers you added stay on, so you can switch between them any time.</string>
     <string name="copy_explain_replace_undo">Undo in History turns %1$s back on.</string>
     <!-- %1$s is the Google TV launcher being turned off -->
@@ -64,8 +64,8 @@
     <string name="copy_next_service">Next, you choose whether to turn on its accessibility service.</string>
 
     <!-- explainLeave; %1$s the launcher Home switches to, the other arg the current one -->
-    <string name="copy_explain_leave_turns_on">Secreto TV Manager turns %1$s back on and makes it open when you press Home.</string>
-    <string name="copy_explain_leave_makes">Secreto TV Manager makes %1$s open when you press Home.</string>
+    <string name="copy_explain_leave_turns_on">SmartHand turns %1$s back on and makes it open when you press Home.</string>
+    <string name="copy_explain_leave_makes">SmartHand makes %1$s open when you press Home.</string>
     <string name="copy_explain_leave_service">It also turns off %1$s\'s accessibility service, which would otherwise take Home straight back.</string>
     <string name="copy_explain_leave_stays">%1$s stays installed and on, so you can make it Home again any time.</string>
     <string name="copy_explain_leave_undo">Undo in History makes %1$s Home again.</string>
@@ -120,10 +120,10 @@
     <string name="copy_download_directly">Download directly</string>
     <string name="copy_install_home">Install a home screen</string>
     <string name="copy_install_it">Install it on your TV</string>
-    <string name="copy_install_it_text">The Play Store is open on the TV, on %1$s\'s page. Use the remote to select Install. Secreto TV Manager moves on by itself once it\'s installed.</string>
+    <string name="copy_install_it_text">The Play Store is open on the TV, on %1$s\'s page. Use the remote to select Install. SmartHand moves on by itself once it\'s installed.</string>
     <string name="copy_store_on">Play Store on %1$s</string>
     <string name="copy_waiting_install">Waiting for install…</string>
-    <string name="copy_downloads_take">Downloads can take a minute. Secreto TV Manager can\'t see the download, only when it\'s done.</string>
+    <string name="copy_downloads_take">Downloads can take a minute. SmartHand can\'t see the download, only when it\'s done.</string>
     <string name="copy_open_store_again">Open Play Store again</string>
     <string name="copy_make_it_home">Make it the home screen?</string>
     <string name="copy_is_installed">%1$s is installed.</string>
@@ -133,7 +133,7 @@
     <string name="copy_launcher_is_home">%1$s is already your home screen.</string>
     <string name="copy_no_store">The Play Store didn\'t open</string>
     <!-- %1$s the TV's name, %2$s the launcher's -->
-    <string name="copy_no_store_text">%1$s didn\'t open the Play Store for Secreto TV Manager. On the TV, open the Play Store yourself and search for %2$s. Secreto TV Manager keeps watching and moves on once it\'s installed.</string>
+    <string name="copy_no_store_text">%1$s didn\'t open the Play Store for SmartHand. On the TV, open the Play Store yourself and search for %2$s. SmartHand keeps watching and moves on once it\'s installed.</string>
     <string name="copy_choose_another">Choose another</string>
     <string name="copy_not_installed">%1$s isn\'t installed</string>
     <string name="copy_wasnt_installed">%1$s wasn\'t installed</string>
@@ -141,18 +141,18 @@
 
     <!-- Installing a launcher's APK (Fire OS, or Download directly): from its developer's GitHub, installed over adb. %1$s the launcher's name -->
     <string name="copy_install_launcher">Install %1$s</string>
-    <string name="copy_fire_install_text">A home screen without ads. Secreto TV Manager installs it on the TV for you; there\'s nothing to do on the TV.</string>
-    <string name="copy_fire_pick_text">A home screen without ads. Download it in your browser, then pick the file here. Secreto TV Manager installs it on the TV.</string>
+    <string name="copy_fire_install_text">A home screen without ads. SmartHand installs it on the TV for you; there\'s nothing to do on the TV.</string>
+    <string name="copy_fire_pick_text">A home screen without ads. Download it in your browser, then pick the file here. SmartHand installs it on the TV.</string>
     <!-- %1$s the app's name -->
-    <string name="copy_downloads_from">Secreto TV Manager downloads %1$s from the developer\'s own release page:</string>
+    <string name="copy_downloads_from">SmartHand downloads %1$s from the developer\'s own release page:</string>
     <!-- %1$s the version, %2$s its size (copy_size_*) -->
     <string name="copy_release">Release %1$s · %2$s</string>
     <string name="copy_where_from">Where it comes from</string>
-    <string name="copy_signed_check">Secreto TV Manager verifies that the APK is signed by the developer of %1$s before installing it on the TV.</string>
+    <string name="copy_signed_check">SmartHand verifies that the APK is signed by the developer of %1$s before installing it on the TV.</string>
     <string name="copy_download_and_install">Download and install</string>
     <!-- Download directly, on a TV with the Play Store; %1$s the app's name -->
     <string name="copy_download_directly_title">Download %1$s directly?</string>
-    <string name="copy_direct_check">Secreto TV Manager checks the app carries the developer\'s signature. It does not scan the app for malicious code, and the app won\'t update on its own.</string>
+    <string name="copy_direct_check">SmartHand checks the app carries the developer\'s signature. It does not scan the app for malicious code, and the app won\'t update on its own.</string>
     <string name="copy_store_safer">Getting it from Play Store is safer and keeps it updated.</string>
     <string name="copy_download_anyway">Download anyway</string>
     <string name="copy_store_instead">Get it from the Play Store on the TV instead.</string>
@@ -176,10 +176,10 @@
     <!-- %1$s the TV's name -->
     <string name="copy_installing_on">Installing on %1$s…</string>
     <string name="copy_wrong_apk">That download isn\'t %1$s</string>
-    <string name="copy_wrong_apk_text">The file from GitHub didn\'t match %1$s\'s package name or its developer\'s signature, so Secreto TV Manager installed nothing on the TV.</string>
+    <string name="copy_wrong_apk_text">The file from GitHub didn\'t match %1$s\'s package name or its developer\'s signature, so SmartHand installed nothing on the TV.</string>
     <string name="copy_wrong_apk_file">That file isn\'t %1$s</string>
-    <string name="copy_wrong_apk_file_text">It didn\'t match %1$s\'s package name or its developer\'s signature, so Secreto TV Manager installed nothing on the TV.</string>
-    <string name="copy_cant_read_file">Secreto TV Manager couldn\'t read that file. Pick it again, or download it again.</string>
+    <string name="copy_wrong_apk_file_text">It didn\'t match %1$s\'s package name or its developer\'s signature, so SmartHand installed nothing on the TV.</string>
+    <string name="copy_cant_read_file">SmartHand couldn\'t read that file. Pick it again, or download it again.</string>
     <string name="copy_cant_install">Couldn\'t install %1$s</string>
     <string name="copy_no_download">Couldn\'t download %1$s</string>
     <string name="copy_no_download_offline">The phone can\'t reach GitHub. Check its internet, then try again.</string>
@@ -189,8 +189,8 @@
     <string name="copy_or_yourself">Or download it yourself</string>
     <string name="copy_yourself_page">Download the app file (.apk) from the release page in your browser.</string>
     <!-- %1$s the release's file name, like Launcher.apk; %2$s the launcher's name -->
-    <string name="copy_yourself_pick_file">Come back and pick %1$s. Secreto TV Manager checks it\'s Projectivy before installing it.</string>
-    <string name="copy_yourself_pick">Come back and pick it. Secreto TV Manager checks it\'s Projectivy before installing it.</string>
+    <string name="copy_yourself_pick_file">Come back and pick %1$s. SmartHand checks it\'s Projectivy before installing it.</string>
+    <string name="copy_yourself_pick">Come back and pick it. SmartHand checks it\'s Projectivy before installing it.</string>
     <string name="copy_latest_release">Latest release</string>
     <string name="copy_pick_downloaded">Pick the downloaded file</string>
     <string name="copy_pick_another">Pick another file</string>
@@ -256,11 +256,11 @@
 
     <string name="copy_uninstall_title">Uninstall %1$s?</string>
     <!-- Uninstalling the launcher on Home: paragraphs; %1$s the launcher, the numbers are step numbers -->
-    <string name="copy_uninstall_home_intro">%1$s is your home screen. Before removing it, Secreto TV Manager:</string>
+    <string name="copy_uninstall_home_intro">%1$s is your home screen. Before removing it, SmartHand:</string>
     <string name="copy_uninstall_home_back">1. Makes %1$s the home screen again, turning it back on if it\'s off.</string>
     <string name="copy_uninstall_home_service">2. Turns off %1$s\'s accessibility service.</string>
     <string name="copy_uninstall_home_remove">%1$d. Uninstalls it, with everything saved in it. This can\'t be undone.</string>
-    <string name="copy_uninstall_home_fails">If a step fails, Secreto TV Manager stops there, says which one, and doesn\'t uninstall.</string>
+    <string name="copy_uninstall_home_fails">If a step fails, SmartHand stops there, says which one, and doesn\'t uninstall.</string>
 
     <string name="copy_system">System</string>
     <string name="copy_system_why">Needed by the TV · can\'t be changed</string>
@@ -276,7 +276,7 @@
     <string name="copy_reading_apps">Reading the TV\'s apps…</string>
     <string name="copy_reading_apps_line">This takes a few seconds.</string>
     <string name="copy_tv_offline">TV offline</string>
-    <string name="copy_off_wifi_line">Join the same Wi-Fi as the TV. Secreto TV Manager reconnects as soon as you\'re on.</string>
+    <string name="copy_off_wifi_line">Join the same Wi-Fi as the TV. SmartHand reconnects as soon as you\'re on.</string>
     <string name="copy_running_offline">Running apps show here once the TV is connected.</string>
     <string name="copy_apps_offline">Apps show here once the TV is connected.</string>
 
@@ -301,10 +301,10 @@
     <string name="copy_unreachable">The TV didn\'t answer. Check it\'s on and on the same Wi-Fi as this phone, then try again.</string>
     <string name="copy_pair_instead">The TV didn\'t let this phone in yet. Pair it once with the code from the TV.</string>
     <string name="copy_logged_out">You were logged out</string>
-    <string name="copy_logged_out_why">The TV removed this phone\'s access. Secreto TV Manager disconnected and stopped asking, so nothing pops up on the TV until you connect again.</string>
+    <string name="copy_logged_out_why">The TV removed this phone\'s access. SmartHand disconnected and stopped asking, so nothing pops up on the TV until you connect again.</string>
     <!-- Names of options in the TV's Developer options menu -->
     <string name="copy_logged_out_cause_revoke">Revoke USB debugging authorisations was chosen on the TV.</string>
-    <string name="copy_logged_out_cause_remove">Remove all other access was used from another phone, or from another Secreto TV Manager build on this phone.</string>
+    <string name="copy_logged_out_cause_remove">Remove all other access was used from another phone, or from another SmartHand build on this phone.</string>
     <string name="copy_logged_out_of">Logged out of %1$s</string>
     <string name="copy_logged_out_just_now">Logged out just now</string>
     <!-- %1$s is a time of day, like 23:00 -->
@@ -342,7 +342,7 @@
     <string name="copy_install_kind_downgrade_versions">This is older than the one on the TV (%1$s here, %2$s on the TV). Android normally refuses that, and the app\'s saved data may not work with the older version.</string>
     <string name="copy_install_kind_downgrade">This is older than the one on the TV. Android normally refuses that, and the app\'s saved data may not work with the older version.</string>
     <string name="copy_allow_downgrade">Install the older version anyway</string>
-    <string name="copy_install_keep_open">Keep Secreto TV Manager open until it\'s done.</string>
+    <string name="copy_install_keep_open">Keep SmartHand open until it\'s done.</string>
     <string name="copy_installed_update">Updated %1$s.</string>
     <string name="copy_installed_reinstall">Reinstalled %1$s.</string>
     <string name="copy_installed_new">Installed %1$s.</string>
@@ -375,19 +375,19 @@
     <string name="copy_cancelled_send">Cancelled. Nothing was left on the TV.</string>
     <string name="copy_cancelled_save">Cancelled. Nothing was saved.</string>
     <string name="copy_cant_read">Couldn\'t read that file on your phone.</string>
-    <string name="copy_cant_undo">This version of Secreto TV Manager can\'t undo that setting.</string>
+    <string name="copy_cant_undo">This version of SmartHand can\'t undo that setting.</string>
     <string name="copy_files_lost">Couldn\'t read this folder. Check the TV is still connected.</string>
 
     <!-- Remote -->
     <string name="copy_key_refused">The TV didn\'t take that key.</string>
     <string name="copy_type_refused">The TV didn\'t take the text. Select a text box on the TV first, then send again.</string>
     <string name="copy_remote_lost">Lost the TV. Check it\'s still on and connected.</string>
-    <string name="copy_no_update_screen">This TV has no update screen Secreto TV Manager can open. Look in its Settings, under System or About.</string>
+    <string name="copy_no_update_screen">This TV has no update screen SmartHand can open. Look in its Settings, under System or About.</string>
     <string name="copy_updates_opened">Opened the update screen on the TV. Look at the TV to check for updates.</string>
     <string name="copy_store_opened">Opened %1$s on the TV.</string>
     <string name="copy_store_cant_open">Couldn\'t open %1$s on the TV.</string>
     <string name="copy_fire_settings_opened">Opened Settings on the TV. Go to My Fire TV (Device &amp; Software on TVs), then About, then Check for updates.</string>
-    <string name="copy_no_fire_update_screen">Secreto TV Manager can\'t open Settings on this TV. On the TV, go to Settings, then My Fire TV (Device &amp; Software on TVs), then About, then Check for updates.</string>
+    <string name="copy_no_fire_update_screen">SmartHand can\'t open Settings on this TV. On the TV, go to Settings, then My Fire TV (Device &amp; Software on TVs), then About, then Check for updates.</string>
     <string name="copy_reboot_refused">The TV said no to restarting. Use its own remote or power button instead.</string>
     <string name="copy_reboot_ignored">The TV didn\'t restart. Use its own remote or power button instead.</string>
     <!-- Lower case: shown after the TV's state -->
@@ -399,7 +399,7 @@
     <!-- Lower case: shown after copy_screen_off -->
     <string name="copy_screen_off_wake">tap any key to wake</string>
     <string name="copy_screen_off_tip">Turns off the TV\'s picture. The app stays connected; any key wakes it.</string>
-    <string name="copy_screen_off_refused">This TV can\'t turn its picture off from Secreto TV Manager.</string>
+    <string name="copy_screen_off_refused">This TV can\'t turn its picture off from SmartHand.</string>
     <string name="copy_screen_on_refused">The TV\'s picture didn\'t come back on. Try again, or restart the TV.</string>
     <string name="copy_cant_type_empty">Type something first.</string>
     <plurals name="copy_cant_type_too_long">
@@ -414,9 +414,9 @@
 
     <string name="copy_remote_restart">Restart TV</string>
     <string name="copy_reboot_title">Restart the TV?</string>
-    <string name="copy_reboot_text">The TV turns off and on again. Secreto TV Manager reconnects by itself when it\'s back, usually within a minute.</string>
+    <string name="copy_reboot_text">The TV turns off and on again. SmartHand reconnects by itself when it\'s back, usually within a minute.</string>
     <string name="copy_restarting_title">Restarting…</string>
-    <string name="copy_restarting_text">The TV is restarting. Secreto TV Manager will reconnect by itself.</string>
+    <string name="copy_restarting_text">The TV is restarting. SmartHand will reconnect by itself.</string>
     <string name="copy_restart_late_title">The TV hasn\'t come back yet</string>
     <string name="copy_restart_late_status">Not back yet</string>
     <string name="copy_restart_late_text">It\'s been a minute. Some TVs take longer to start; Retry waits another minute.</string>
@@ -439,7 +439,7 @@
         <item quantity="one">%1$d app was uninstalled, so its button left the Remote.</item>
         <item quantity="other">%1$d apps were uninstalled, so their buttons left the Remote.</item>
     </plurals>
-    <string name="copy_restarting_soon">Secreto TV Manager reconnects on its own when the TV is back, usually within a couple of minutes.</string>
+    <string name="copy_restarting_soon">SmartHand reconnects on its own when the TV is back, usually within a couple of minutes.</string>
     <string name="copy_restarting_long">Taking a while. Some TVs turn network debugging off when they restart. If it doesn\'t come back, turn it on again in the TV\'s Developer options.</string>
 
     <!-- TV tweaks -->
@@ -450,7 +450,7 @@
     <string name="copy_dns_state_off">Off. Turn on to block ads and trackers in every app on the TV.</string>
     <string name="copy_dns_too_old">Needs Android 9 or newer. This TV is older.</string>
     <string name="copy_dns_dialog">Block ads on the whole TV?</string>
-    <string name="copy_dns_text">The TV will look up every address through this ad-blocking DNS provider. AdGuard is free and needs no account. Secreto TV Manager then checks the TV can still look addresses up, and puts it back if not. Undo is in History.</string>
+    <string name="copy_dns_text">The TV will look up every address through this ad-blocking DNS provider. AdGuard is free and needs no account. SmartHand then checks the TV can still look addresses up, and puts it back if not. Undo is in History.</string>
     <string name="copy_dns_field">DNS provider</string>
     <string name="copy_dns_bad">Enter a hostname like dns.adguard-dns.com. An IP address won\'t work here.</string>
     <string name="copy_dns_confirm">Turn on</string>
@@ -484,14 +484,14 @@
 
     <!-- Who has access -->
     <string name="copy_warning_title">Another computer is connected to this TV</string>
-    <string name="copy_warning_text">It can do everything Secreto TV Manager can: install or remove apps, read files and control the screen.</string>
+    <string name="copy_warning_text">It can do everything SmartHand can: install or remove apps, read files and control the screen.</string>
     <string name="copy_its_mine">It\'s mine</string>
     <string name="copy_remove_access">Remove all other access…</string>
     <string name="copy_connected_now">Connected now</string>
     <string name="copy_who_has_access">Who has access</string>
     <string name="copy_history">History</string>
     <string name="copy_advanced_monitor">Advanced monitor</string>
-    <string name="copy_share">Share Secreto TV Manager</string>
+    <string name="copy_share">Share SmartHand</string>
 
     <!-- Reset TV -->
     <string name="copy_reset_tv">Reset TV to how it shipped</string>
@@ -619,10 +619,10 @@
         <item quantity="other">%1$d changes to put back</item>
     </plurals>
     <plurals name="copy_put_back_title">
-        <item quantity="one">%1$d change Secreto TV Manager made is still in place</item>
-        <item quantity="other">%1$d changes Secreto TV Manager made are still in place</item>
+        <item quantity="one">%1$d change SmartHand made is still in place</item>
+        <item quantity="other">%1$d changes SmartHand made are still in place</item>
     </plurals>
-    <string name="copy_put_back_text">Restore everything puts this TV back as it was before Secreto TV Manager\'s first change:</string>
+    <string name="copy_put_back_text">Restore everything puts this TV back as it was before SmartHand\'s first change:</string>
     <plurals name="copy_restore_on">
         <item quantity="one">Turns %1$d app back on</item>
         <item quantity="other">Turns %1$d apps back on</item>
@@ -667,14 +667,14 @@
     <string name="copy_waiting_text">An Allow prompt for it is on the TV now. It can\'t do anything until you choose Allow there. Not yours? Choose Deny.</string>
     <string name="copy_answer">Answer</string>
     <string name="copy_new_chip">New</string>
-    <string name="copy_new_key_text">Allowed on the TV while Secreto TV Manager wasn\'t watching. Not yours? Remove all other access.</string>
+    <string name="copy_new_key_text">Allowed on the TV while SmartHand wasn\'t watching. Not yours? Remove all other access.</string>
     <string name="copy_allowed_computers">Allowed computers</string>
     <string name="copy_unnamed_computer">Unnamed computer</string>
     <string name="copy_cant_check_connected">This TV doesn\'t say who is connected.</string>
     <string name="copy_cant_check_allowed">This TV doesn\'t list its allowed computers.</string>
     <string name="copy_nobody_allowed">No computer is allowed. The next one to connect has to be allowed on the TV.</string>
     <string name="copy_access_foot_link">The TV doesn\'t say which allowed computer is behind a connection. If you don\'t recognise an address, remove all other access.</string>
-    <string name="copy_access_foot_all">Android can\'t remove one computer on its own: this clears every computer, then you allow Secreto TV Manager again.</string>
+    <string name="copy_access_foot_all">Android can\'t remove one computer on its own: this clears every computer, then you allow SmartHand again.</string>
     <string name="copy_never_seen">Never seen</string>
     <string name="copy_last_seen_just_now">Last seen just now</string>
     <!-- %1$s is a time of day, like 23:00 -->
@@ -690,7 +690,7 @@
     <string name="copy_remove_title">Remove all other access</string>
     <string name="copy_confirm_title">Remove all other access?</string>
     <string name="copy_confirm_text">Every computer this TV has allowed loses access, your own computers too: they\'ll need allowing again.</string>
-    <string name="copy_confirm_remote">Secreto TV Manager reconnects straight away. Keep the TV remote handy: the TV asks you to allow this phone.</string>
+    <string name="copy_confirm_remote">SmartHand reconnects straight away. Keep the TV remote handy: the TV asks you to allow this phone.</string>
     <string name="copy_confirm_button">Remove access</string>
     <string name="copy_cancel">Cancel</string>
     <string name="copy_revoking">Removing access…</string>
@@ -707,28 +707,28 @@
     <string name="copy_ask_again">Ask the TV again</string>
     <string name="copy_checking">Checking the TV…</string>
     <string name="copy_done_title">Only this phone has access</string>
-    <string name="copy_done_text">Secreto TV Manager checked the TV again: this phone is the only allowed computer, and nothing else is connected.</string>
+    <string name="copy_done_text">SmartHand checked the TV again: this phone is the only allowed computer, and nothing else is connected.</string>
     <string name="copy_trust_warning">Only allow computers and apps you trust. Anything you allow can install apps, read files and control the TV.</string>
     <string name="copy_back_to">Back to %1$s</string>
     <string name="copy_still_title">Another computer is still connected</string>
     <!-- %1$s is copy_connection_from or a computer's name, %2$s the TV -->
-    <string name="copy_still_text">Secreto TV Manager still sees %1$s on %2$s. It may have connected again straight away. Turn it off or unplug it from the network, then try again.</string>
-    <string name="copy_still_open_text">Secreto TV Manager still sees %1$s on %2$s. Its access is gone, but the TV keeps a connection open until it ends. Restart the TV to end it.</string>
+    <string name="copy_still_text">SmartHand still sees %1$s on %2$s. It may have connected again straight away. Turn it off or unplug it from the network, then try again.</string>
+    <string name="copy_still_open_text">SmartHand still sees %1$s on %2$s. Its access is gone, but the TV keeps a connection open until it ends. Restart the TV to end it.</string>
     <string name="copy_check_again">Check again</string>
     <string name="copy_restart_tv">Restart the TV</string>
     <string name="copy_restarting_to_check">Restarting the TV…</string>
     <!-- %1$s is an IP address -->
     <string name="copy_connection_from">a connection from %1$s</string>
     <string name="copy_unconfirmed_title">Revoked on the TV</string>
-    <string name="copy_unconfirmed_text">Secreto TV Manager can\'t check the list on this TV. Look under Developer options to confirm.</string>
+    <string name="copy_unconfirmed_text">SmartHand can\'t check the list on this TV. Look under Developer options to confirm.</string>
     <string name="copy_done">Done</string>
-    <string name="copy_manual_intro">This TV didn\'t take Secreto TV Manager\'s request, so it\'s two steps on the TV. Afterwards only this phone can use ADB on it; your own computers will need allowing again.</string>
+    <string name="copy_manual_intro">This TV didn\'t take SmartHand\'s request, so it\'s two steps on the TV. Afterwards only this phone can use ADB on it; your own computers will need allowing again.</string>
     <string name="copy_manual_step_1">Open Developer options on the TV</string>
     <!-- Menu path in Android TV's settings -->
-    <string name="copy_manual_step_1_text">Secreto TV Manager opens it for you. If nothing happens on the TV, go to Settings → Device Preferences → Developer options.</string>
+    <string name="copy_manual_step_1_text">SmartHand opens it for you. If nothing happens on the TV, go to Settings → Device Preferences → Developer options.</string>
     <string name="copy_open_on_tv">Open on TV</string>
     <string name="copy_manual_step_2">Choose “Revoke USB debugging authorisations”</string>
-    <string name="copy_manual_step_2_text">Then come back here, and Secreto TV Manager asks the TV to allow this phone again.</string>
+    <string name="copy_manual_step_2_text">Then come back here, and SmartHand asks the TV to allow this phone again.</string>
     <string name="copy_manual_done">I\'ve revoked it</string>
     <string name="copy_dev_options_failed">Couldn\'t open Developer options on the TV. Go to Settings → Device Preferences → Developer options.</string>
 
@@ -791,7 +791,7 @@
     <string name="data_protected_tv_inputs_remote">your remote or HDMI inputs could stop working</string>
     <string name="data_protected_setup_wizard">the TV may get stuck on restart without it</string>
     <string name="data_protected_updates">the TV gets its updates through this</string>
-    <string name="data_protected_unknown_home">this TV didn\'t say which app is its home screen, so Secreto TV Manager won\'t change anything</string>
+    <string name="data_protected_unknown_home">this TV didn\'t say which app is its home screen, so SmartHand won\'t change anything</string>
     <string name="data_protected_came_with_tv">it came with the TV, so it can only be disabled</string>
     <string name="data_protected_disabled_by_tv">the TV turned this off itself, so it can\'t be turned back on from here</string>
 
@@ -846,7 +846,7 @@
 
     <string name="data_lists_not_https">the address has to start with https://</string>
     <string name="data_lists_unreachable">couldn\'t reach that address. Check it and the phone\'s internet</string>
-    <string name="data_lists_not_a_list">this source isn\'t a Secreto TV Manager list</string>
+    <string name="data_lists_not_a_list">this source isn\'t a SmartHand list</string>
 
     <!-- Listed in place of an app name for native daemons and system uids. -->
     <string name="data_app_names_system">Android system</string>
@@ -972,7 +972,7 @@
     <!-- Ticked apps in a group: "3 of 5" -->
     <string name="lists_group_count">%1$d of %2$d</string>
     <string name="lists_help_add_title">Not in the list? Help add this TV</string>
-    <string name="lists_help_add_text">Send its model and stock apps to cleanyourtv, where Secreto TV Manager’s lists come from. You see the text first.</string>
+    <string name="lists_help_add_text">Send its model and stock apps to cleanyourtv, where SmartHand’s lists come from. You see the text first.</string>
     <string name="lists_help_add_button">Help add this TV</string>
     <string name="lists_not_this_tv">Not this TV?</string>
     <plurals name="lists_disable_apps_confirm">
@@ -982,11 +982,11 @@
     <string name="lists_disable_text">Each one is hidden and stops running. Nothing is deleted; every one shows in History, where you can turn it back on.</string>
     <string name="lists_disable_yes">Yes, disable them</string>
     <string name="lists_cancel">Cancel</string>
-    <string name="lists_about_title">About Secreto TV Manager</string>
+    <string name="lists_about_title">About SmartHand</string>
     <string name="lists_about_version">Version %1$s</string>
     <string name="lists_about_website">Original Tellyscope project</string>
     <string name="lists_about_demo">Watch the demo on YouTube</string>
-    <string name="lists_about_licence">Secreto TV Manager is based on Tellyscope. Copyright © 2026 Tellyscope contributors. Free software under the GNU GPL v3.</string>
+    <string name="lists_about_licence">SmartHand is based on Tellyscope. Copyright © 2026 Tellyscope contributors. Free software under the GNU GPL v3.</string>
     <!-- %1$s is the first 12 characters of a git commit -->
     <string name="lists_about_lists_commit">Device lists are adapted from cleanyourtv by Gathin (MIT licence), commit %1$s.</string>
     <string name="lists_about_lists_pending">Device lists are adapted from cleanyourtv by Gathin (MIT licence), once they have downloaded.</string>
@@ -1104,12 +1104,12 @@
     <string name="report_title_new_tv">Help add this TV</string>
     <string name="report_title_problem">Report a problem</string>
     <string name="report_subtitle_new_tv">Opens cleanyourtv’s “My TV” form on GitHub</string>
-    <string name="report_subtitle_problem">Opens an issue on Secreto TV Manager’s GitHub</string>
+    <string name="report_subtitle_problem">Opens an issue on SmartHand’s GitHub</string>
     <string name="report_close">Close</string>
     <!-- Followed by report_note_rest or report_note_nothing_sent -->
     <string name="report_note_own_account">You post it from your own GitHub account.</string>
     <string name="report_note_rest">What doesn’t fit the link can go in a comment after you post.</string>
-    <string name="report_note_nothing_sent">Secreto TV Manager sends nothing by itself.</string>
+    <string name="report_note_nothing_sent">SmartHand sends nothing by itself.</string>
     <string name="report_open_github">Open GitHub</string>
     <string name="report_reading_tv">Reading the TV…</string>
     <string name="report_no_tv">No TV connected</string>
@@ -1133,7 +1133,7 @@
     <!-- %1$s is a GitHub repository, like owner/tellyscope -->
     <string name="report_add_rest_note">Opens your newest issue on %1$s. If it’s not the right one, pick yours from the list there.</string>
     <string name="report_copy_and_open">Copy and open your issue</string>
-    <string name="report_add_rest_text">This is the comment. GitHub can’t fill in a comment from a link, so Secreto TV Manager copies it and opens your issue: tap the comment box there and paste.</string>
+    <string name="report_add_rest_text">This is the comment. GitHub can’t fill in a comment from a link, so SmartHand copies it and opens your issue: tap the comment box there and paste.</string>
     <string name="report_posted_title">Posted it? Add the rest as a comment</string>
     <plurals name="report_posted_apps_cut">
         <item quantity="one">%1$d apps didn’t fit in the link. Adding them helps cleanyourtv write the full list.</item>
@@ -1162,17 +1162,17 @@
         <item quantity="one">Put back %1$d change?</item>
         <item quantity="other">Put back %1$d changes?</item>
     </plurals>
-    <string name="device_restore_text">Turns back on every app Secreto TV Manager disabled on this TV. Apps that were already off before Secreto TV Manager\'s first change stay off.</string>
+    <string name="device_restore_text">Turns back on every app SmartHand disabled on this TV. Apps that were already off before SmartHand\'s first change stay off.</string>
     <string name="device_restore_button">Put back</string>
     <string name="device_rename_title">Rename this TV</string>
     <string name="device_rename_text">Only this phone sees the name. Nothing on the TV changes.</string>
     <string name="device_save">Save</string>
     <!-- %1$s is the TV's name -->
     <string name="device_forget_title">Forget %1$s?</string>
-    <string name="device_forget_text">Secreto TV Manager stops reconnecting to it and removes it from this phone. Nothing on the TV changes. You can add it again from a scan.</string>
+    <string name="device_forget_text">SmartHand stops reconnecting to it and removes it from this phone. Nothing on the TV changes. You can add it again from a scan.</string>
     <string name="device_forget">Forget</string>
     <string name="device_not_allowed_title">The TV didn\'t allow this phone</string>
-    <string name="device_not_allowed_text">Its debugging access was turned off, reset, or denied. Secreto TV Manager stopped asking so the TV isn\'t flooded with prompts.</string>
+    <string name="device_not_allowed_text">Its debugging access was turned off, reset, or denied. SmartHand stopped asking so the TV isn\'t flooded with prompts.</string>
     <string name="device_connect_again">Connect again</string>
     <!-- "Always allow from this computer" is the TV's own wording -->
     <string name="device_not_allowed_hint">Then press Allow on the TV, and tick \"Always allow from this computer\".</string>
@@ -1226,7 +1226,7 @@
     <string name="guide_done">Done</string>
     <string name="guide_tip_same_wifi">Keep the phone and the TV on the same Wi-Fi. Guest networks often keep devices apart.</string>
     <string name="guide_tip_debugging_off">Debugging switched itself off? Some TVs reset it after a restart. Turn it back on and this screen finds the TV again.</string>
-    <string name="guide_tip_vega">No Developer options after 7 presses? Newer Fire TVs run Vega OS, which isn\'t Android, and Secreto TV Manager can\'t reach them.</string>
+    <string name="guide_tip_vega">No Developer options after 7 presses? Newer Fire TVs run Vega OS, which isn\'t Android, and SmartHand can\'t reach them.</string>
     <string name="guide_tip_by_ip">Still nothing? Add the TV by its IP address, from the TV\'s network settings.</string>
     <string name="guide_help_title">Can\'t find your TV?</string>
     <string name="guide_add_by_ip">Add by IP address</string>
@@ -1298,17 +1298,17 @@
 
     <!-- SettingsScreen -->
     <!-- Sent through the share sheet; %1$s is the project's web address -->
-    <string name="settings_share_text">Secreto TV Manager manages your Android TV from your phone: apps, debloat, remote control and files over Wi-Fi. Official source: %1$s</string>
+    <string name="settings_share_text">SmartHand manages your Android TV from your phone: apps, debloat, remote control and files over Wi-Fi. Official source: %1$s</string>
     <string name="settings_title">Settings</string>
     <string name="settings_back_to_tv">Back to the TV\'s page</string>
     <string name="settings_check_updates">Check for updates</string>
-    <string name="settings_check_updates_alpha">Every 5 minutes on alpha builds, check official Secreto TV Manager releases on GitHub. Only published stable releases are checked. No APK is downloaded.</string>
-    <string name="settings_check_updates_release">Every 30 minutes, check official Secreto TV Manager releases on GitHub. No APK is downloaded or installed.</string>
+    <string name="settings_check_updates_alpha">Every 5 minutes on alpha builds, check official SmartHand releases on GitHub. Only published stable releases are checked. No APK is downloaded.</string>
+    <string name="settings_check_updates_release">Every 30 minutes, check official SmartHand releases on GitHub. No APK is downloaded or installed.</string>
     <string name="settings_key_haptics">Vibrate on key press</string>
     <string name="settings_key_haptics_text">A short tick for each key on the Remote.</string>
     <string name="settings_report">Report a problem</string>
-    <string name="settings_report_text">Opens an issue on Secreto TV Manager’s GitHub. You see the text first.</string>
-    <string name="settings_share_hint">Share the link to Secreto TV Manager’s official GitHub repository.</string>
+    <string name="settings_report_text">Opens an issue on SmartHand’s GitHub. You see the text first.</string>
+    <string name="settings_share_hint">Share the link to SmartHand’s official GitHub repository.</string>
     <string name="settings_whats_new">What’s new</string>
     <string name="settings_whats_new_text">What changed in this version and the ones before it.</string>
     <string name="whats_new_back">Back to Settings</string>
@@ -1316,7 +1316,7 @@
     <string name="whats_new_new">New</string>
     <string name="whats_new_improved">Improved</string>
     <string name="whats_new_fixed">Fixed</string>
-    <string name="whats_new_update_out">Secreto TV Manager %1$s is out</string>
+    <string name="whats_new_update_out">SmartHand %1$s is out</string>
     <string name="whats_new_you_have">You have %1$s.</string>
     <string name="whats_new_update">Update</string>
     <string name="whats_new_not_installed">Not installed</string>
@@ -1361,7 +1361,7 @@
     <string name="connect_check_restart">Some TVs switch debugging off after a restart. Turn it back on.</string>
     <string name="connect_cant_reach">Can\'t reach the TV</string>
     <string name="connect_off_wifi">This phone isn\'t on Wi-Fi. Join the same Wi-Fi as the TV, then try again.</string>
-    <string name="connect_off_wifi_waiting">This phone isn\'t on Wi-Fi. Join the same Wi-Fi as the TV. Secreto TV Manager carries on as soon as you\'re on.</string>
+    <string name="connect_off_wifi_waiting">This phone isn\'t on Wi-Fi. Join the same Wi-Fi as the TV. SmartHand carries on as soon as you\'re on.</string>
     <string name="connect_waiting_wifi">Waiting for Wi-Fi…</string>
     <string name="connect_tv_silent">This phone is on Wi-Fi, but the TV didn\'t answer.</string>
     <string name="connect_check_on">Is the TV on? Some TVs drop off Wi-Fi when they sleep.</string>
@@ -1425,7 +1425,7 @@
     <string name="scan_back">Back</string>
     <string name="scan_title">Add your TV</string>
     <string name="scan_no_lan">You\'re not on Wi-Fi, so only TVs that announce themselves show up. Join your TV\'s Wi-Fi.</string>
-    <string name="scan_vpn">A VPN is on, so Secreto TV Manager can\'t search your Wi-Fi. TVs that announce themselves still show up. Add your TV by IP address, or allow local network access in your VPN app.</string>
+    <string name="scan_vpn">A VPN is on, so SmartHand can\'t search your Wi-Fi. TVs that announce themselves still show up. Add your TV by IP address, or allow local network access in your VPN app.</string>
     <string name="scan_same_wifi">Keep your phone and TV on the same Wi-Fi.</string>
     <string name="scan_add_by_ip">Add by IP address</string>
     <string name="scan_cant_find">Can\'t find your TV?</string>
@@ -1438,10 +1438,10 @@
     <string name="scan_continue">Continue</string>
     <string name="scan_looking_first">Looking for your TV…</string>
     <string name="scan_looking_more">Looking for more TVs…</string>
-    <string name="scan_none_yet">No TV yet. Secreto TV Manager looks again in a moment.</string>
+    <string name="scan_none_yet">No TV yet. SmartHand looks again in a moment.</string>
     <string name="scan_again">Scan again</string>
     <string name="scan_off_wifi_title">This phone isn\'t on Wi-Fi</string>
-    <string name="scan_off_wifi_text">Join the same Wi-Fi as your TV. Secreto TV Manager looks for it again as soon as you\'re on.</string>
+    <string name="scan_off_wifi_text">Join the same Wi-Fi as your TV. SmartHand looks for it again as soon as you\'re on.</string>
     <string name="scan_open_wifi">Open Wi-Fi settings</string>
     <string name="scan_ip_hint">Find it on the TV under Settings → Network → your Wi-Fi.</string>
     <!-- %1$s is the phone's address range, in CIDR form -->
@@ -1502,14 +1502,14 @@
 
     <!-- Nearby devices permission (also shown on the welcome screen) -->
     <string name="permission_title">Find TVs on your Wi-Fi</string>
-    <string name="permission_local_network_text">Android asks before an app talks to other devices on your Wi-Fi. Secreto TV Manager only connects to the TVs you pick.</string>
-    <string name="permission_denied">Without it, Secreto TV Manager can\'t see any TV. In Settings, open Permissions → Nearby devices and choose Allow.</string>
+    <string name="permission_local_network_text">Android asks before an app talks to other devices on your Wi-Fi. SmartHand only connects to the TVs you pick.</string>
+    <string name="permission_denied">Without it, SmartHand can\'t see any TV. In Settings, open Permissions → Nearby devices and choose Allow.</string>
     <string name="permission_open_settings">Open Settings</string>
     <string name="permission_ask_again">Ask again</string>
 
     <!-- Update dialog -->
     <!-- The argument is the version, e.g. 0.3.0. -->
-    <string name="update_title">Secreto TV Manager %1$s is available</string>
+    <string name="update_title">SmartHand %1$s is available</string>
     <string name="update_no_notes">No release notes.</string>
     <!-- Last line when the release notes are cut short. -->
     <string name="update_more_notes">…and more on GitHub</string>
@@ -1519,21 +1519,21 @@
 
     <!-- Welcome -->
     <string name="welcome_skip">Skip</string>
-    <string name="welcome_title">Welcome to Secreto TV Manager</string>
+    <string name="welcome_title">Welcome to SmartHand</string>
     <string name="welcome_text">See what\'s running on your Android TV, and turn off the apps you don\'t need. All from your phone, over Wi-Fi.</string>
     <string name="welcome_step_1">Turn on debugging on your TV. The next screen shows how for your brand.</string>
-    <string name="welcome_step_2">Secreto TV Manager finds the TV on your Wi-Fi.</string>
+    <string name="welcome_step_2">SmartHand finds the TV on your Wi-Fi.</string>
     <string name="welcome_step_3">Type the code the TV shows, or choose Allow when it asks.</string>
-    <string name="copy_not_projectivy_text">The file from GitHub didn\'t match Projectivy\'s package name or its developer\'s signature, so Secreto TV Manager installed nothing on the TV.</string>
-    <string name="copy_not_projectivy_file_text">It didn\'t match Projectivy\'s package name or its developer\'s signature, so Secreto TV Manager installed nothing on the TV.</string>
+    <string name="copy_not_projectivy_text">The file from GitHub didn\'t match Projectivy\'s package name or its developer\'s signature, so SmartHand installed nothing on the TV.</string>
+    <string name="copy_not_projectivy_file_text">It didn\'t match Projectivy\'s package name or its developer\'s signature, so SmartHand installed nothing on the TV.</string>
     <plurals name="copy_still_off_title">
-        <item quantity="one">%1$d app Secreto TV Manager turned off is still off</item>
-        <item quantity="other">%1$d apps Secreto TV Manager turned off are still off</item>
+        <item quantity="one">%1$d app SmartHand turned off is still off</item>
+        <item quantity="other">%1$d apps SmartHand turned off are still off</item>
     </plurals>
-    <string name="copy_still_off_text">Restore everything turns them back on. Apps that were off before Secreto TV Manager\'s first change stay off.</string>
+    <string name="copy_still_off_text">Restore everything turns them back on. Apps that were off before SmartHand\'s first change stay off.</string>
     <string name="developer_about">About &amp; developer</string>
     <string name="developer_version">Version %1$s · build %2$d</string>
-    <string name="developer_credit">Customized and maintained by SecretoTools</string>
+    <string name="developer_credit">SmartHand · Djamel Benmeddah · Based on Secreto TV Manager (SecretoTools) and Tellyscope · GPL-3.0</string>
     <string name="developer_description">SecretoTools develops and maintains this customized fork of Tellyscope, with its own branding, Ocean Blue design and Arabic and French localization.</string>
     <string name="developer_website">Official SecretoTools website</string>
     <string name="developer_source">Fork source code on GitHub</string>
@@ -1553,7 +1553,7 @@
     <string name="social_open_youtube">Open SecretofNet on YouTube</string>
     <string name="social_open_instagram">Open SecretofNet on Instagram</string>
     <string name="update_no_published">No published updates available</string>
-    <string name="whats_new_no_history">Published Secreto TV Manager changes will appear here.</string>
+    <string name="whats_new_no_history">Published SmartHand changes will appear here.</string>
     <string name="about_by_secreto">by SecretoTools</string>
     <string name="about_credits">Credits &amp; licenses</string>
     <string name="about_show_credits">Show credits and licenses</string>
